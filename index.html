@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>STEM Hóa Học | Hệ Sinh Thái Aquaponics Tái Chế & Thác Nước 3D</title>
+  <title>STEM Hóa Học | Vườn Tưới Sinh Thái Tự Động Tái Chế & Hồ Trang Trí 3D</title>
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -103,17 +103,17 @@
             </svg>
           </div>
           <div>
-            <div class="font-display font-extrabold text-sm sm:text-base tracking-tight text-white leading-none">STEM AQUAPONICS TÁI CHẾ</div>
+            <div class="font-display font-extrabold text-sm sm:text-base tracking-tight text-white leading-none">STEM VƯỜN TƯỚI TÁI CHẾ</div>
             <div class="text-[11px] text-sky-300/90 font-medium mt-0.5">Nhóm 4 • 12A01 • THPT Nam Hà</div>
           </div>
         </a>
 
         <nav class="hidden md:flex items-center gap-1 lg:gap-2 text-sm font-medium text-slate-200">
-          <a href="#sec-01" class="px-3 py-2 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition">01. Aquaponics & Nhựa</a>
+          <a href="#sec-01" class="px-3 py-2 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition">01. Hóa học Xanh & Nhựa</a>
           <a href="#sec-02" class="px-3 py-2 rounded-xl bg-sky-500/20 text-sky-200 border border-sky-400/30 hover:bg-sky-500/30 transition">02. Mô hình 3D 360°</a>
           <a href="#sec-03" class="px-3 py-2 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition">03. Cấu tạo 2 Bơm</a>
-          <a href="#sec-04" class="px-3 py-2 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition">04. Quy trình</a>
-          <a href="#sec-05" class="px-3 py-2 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition">05. Tuần hoàn & IoT</a>
+          <a href="#sec-04" class="px-3 py-2 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition">04. Vận hành</a>
+          <a href="#sec-05" class="px-3 py-2 rounded-xl hover:bg-white/10 hover:text-emerald-300 transition">05. Wi-Fi & An toàn</a>
         </nav>
 
         <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl bg-white/5 border border-white/15 text-slate-200" aria-label="Mở menu">
@@ -121,11 +121,11 @@
         </button>
       </div>
       <div id="mobile-menu" class="hidden md:hidden border-t border-sky-400/20 bg-slate-950/95 px-4 py-3 space-y-1 text-sm">
-        <a href="#sec-01" class="mobile-nav-link block px-3 py-2 rounded-xl hover:bg-white/10">01. Aquaponics & Tái chế Nhựa</a>
+        <a href="#sec-01" class="mobile-nav-link block px-3 py-2 rounded-xl hover:bg-white/10">01. Hóa học Xanh & Tái chế Nhựa</a>
         <a href="#sec-02" class="mobile-nav-link block px-3 py-2 rounded-xl bg-sky-500/20 text-sky-200 font-semibold">02. Phòng trưng bày 3D 360°</a>
-        <a href="#sec-03" class="mobile-nav-link block px-3 py-2 rounded-xl hover:bg-white/10">03. Cấu tạo Vỏ nhựa & Phần cứng</a>
-        <a href="#sec-04" class="mobile-nav-link block px-3 py-2 rounded-xl hover:bg-white/10">04. Quy trình 5 bước chế tạo</a>
-        <a href="#sec-05" class="mobile-nav-link block px-3 py-2 rounded-xl hover:bg-white/10">05. Tuần hoàn kép & Kết nối Web</a>
+        <a href="#sec-03" class="mobile-nav-link block px-3 py-2 rounded-xl hover:bg-white/10">03. Cấu tạo Vật liệu & Phần cứng</a>
+        <a href="#sec-04" class="mobile-nav-link block px-3 py-2 rounded-xl hover:bg-white/10">04. Quy trình Hiệu chuẩn & Trình diễn</a>
+        <a href="#sec-05" class="mobile-nav-link block px-3 py-2 rounded-xl hover:bg-white/10">05. Kết nối ESP8266 & Đánh giá An toàn</a>
       </div>
     </header>
 
@@ -137,95 +137,92 @@
 
         <div class="relative z-10 max-w-4xl">
           <div class="flex flex-wrap items-center gap-2 mb-5">
-            <span class="px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase bg-emerald-400/15 text-emerald-300 border border-emerald-400/35">Dự án STEM Hóa Học & IoT</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase bg-emerald-400/15 text-emerald-300 border border-emerald-400/35">Dự án STEM Hóa Học Lớp 12</span>
             <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-sky-400/15 text-sky-200 border border-sky-400/30">Trường THPT Nam Hà • Nhóm 4 – 12A01</span>
             <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-violet-400/15 text-violet-200 border border-violet-400/30">Năm học 2026 – 2027</span>
           </div>
 
-          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[50px] leading-[1.15] tracking-tight text-white mb-5">
-            HỆ SINH THÁI AQUAPONICS TÁI CHẾ<br />
-            <span class="text-cosmic-gradient">HỒ CÁ · THÁC OXY 4 TẦNG · TƯỚI NHỎ GIỌT ESP8266</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[48px] leading-[1.15] tracking-tight text-white mb-5">
+            MÔ HÌNH VƯỜN TƯỚI SINH THÁI TỰ ĐỘNG<br />
+            <span class="text-cosmic-gradient">TÁI CHẾ NHỰA · HỒ TRANG TRÍ · VÒI PHUN XOAY VÒNG</span>
           </h1>
 
           <p class="text-slate-200/90 text-base sm:text-lg leading-relaxed max-w-3xl mb-8">
-            Nâng cấp mô hình tái chế rác thải nhựa thành hệ cộng sinh <strong class="text-emerald-300">Cá – Rau xanh – Lọc rễ hồi lưu khép kín</strong>. Giữ nguyên nền tảng phần cứng <strong class="text-sky-300">2 máy bơm độc lập</strong> (Bơm 1 tưới nhỏ giọt Relay D1 & Bơm 2 thác nước tạo oxy MOSFET PWM D2), bổ sung <strong class="text-amber-300">1 cảm biến nhiệt độ đất DS18B20 (D5)</strong>, <strong class="text-yellow-300">đèn LED Grow Light (D7)</strong> và điều khiển Thủ công toàn quyền trên Web ESP8266.
+            Ứng dụng kiến thức <strong class="text-emerald-300">Hóa học Xanh & Polime (Lớp 12)</strong> tái sử dụng khay nhựa, chai nhựa PET xanh, nắp chai và hàng rào tái chế thành mô hình vườn sinh thái kết hợp hồ nước cảnh quan. Tích hợp mạch <strong class="text-sky-300">NodeMCU ESP8266</strong> đọc cảm biến độ ẩm đất (<strong class="text-amber-300">A0</strong>), điều khiển độc lập <strong class="text-emerald-300">Bơm 1 (Relay D1)</strong> cấp nước cho vòi phun xoay vòng và <strong class="text-cyan-300">Bơm 2 (MOSFET PWM D2)</strong> vận hành thác nắp chai trang trí.
           </p>
 
           <div class="flex flex-wrap gap-3.5 mb-9">
             <a href="#sec-02" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl font-bold text-slate-950 bg-gradient-to-r from-emerald-400 via-teal-300 to-sky-400 hover:brightness-110 transition shadow-lg shadow-emerald-500/25">
-              Khám phá Mô hình Aquaponics 3D 360°
+              Khám phá Mô hình 3D 360° Đúng Thực Tế
             </a>
             <a href="#sec-01" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/20 transition">
-              Xem phân tích Hóa học & Sinh thái
+              Cơ sở Hóa học Polime & Tái chế
             </a>
           </div>
 
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             <div class="glass-panel rounded-2xl p-4">
-              <div class="text-2xl sm:text-3xl font-display font-extrabold text-emerald-300">Aquaponics</div>
-              <div class="text-xs sm:text-sm text-slate-300 mt-1">Hồ cá cấp dinh dưỡng cho rau; rễ rau lọc nước hồi lưu sạch về hồ</div>
+              <div class="text-xl sm:text-2xl font-display font-extrabold text-emerald-300">Hóa học Polime</div>
+              <div class="text-xs sm:text-sm text-slate-300 mt-1">Tái sử dụng nhựa nhiệt dẻo PET & HDPE giảm phát thải vi nhựa</div>
             </div>
             <div class="glass-panel rounded-2xl p-4">
-              <div class="text-2xl sm:text-3xl font-display font-extrabold text-sky-300">2 Bơm Độc Lập</div>
-              <div class="text-xs sm:text-sm text-slate-300 mt-1">Bơm 1 tưới nhỏ giọt (D1) & Bơm 2 thác oxy 4 tầng PWM (D2)</div>
+              <div class="text-xl sm:text-2xl font-display font-extrabold text-sky-300">2 Bơm Độc Lập</div>
+              <div class="text-xs sm:text-sm text-slate-300 mt-1">Bơm 1 vòi xoay vòng (D1) & Bơm 2 cụm tháp chai xanh PWM (D2)</div>
             </div>
             <div class="glass-panel rounded-2xl p-4">
-              <div class="text-2xl sm:text-3xl font-display font-extrabold text-amber-300">DS18B20 + LED</div>
-              <div class="text-xs sm:text-sm text-slate-300 mt-1">1 cảm biến nhiệt độ cắm đất (D5) & đèn LED Grow Light PWM (D7)</div>
+              <div class="text-xl sm:text-2xl font-display font-extrabold text-amber-300">Cảm biến Ẩm A0</div>
+              <div class="text-xs sm:text-sm text-slate-300 mt-1">Đo 10 mẫu trung bình, hiệu chuẩn mốc KHÔ – ƯỚT lưu EEPROM</div>
             </div>
             <div class="glass-panel rounded-2xl p-4">
-              <div class="text-2xl sm:text-3xl font-display font-extrabold text-violet-300">Toàn Quyền Web</div>
-              <div class="text-xs sm:text-sm text-slate-300 mt-1">Thủ công bật/tắt mọi lúc, biểu đồ CSV & cảnh báo Email/Telegram</div>
+              <div class="text-xl sm:text-2xl font-display font-extrabold text-violet-300">Web Nội Bộ AP</div>
+              <div class="text-xs sm:text-sm text-slate-300 mt-1">Điều khiển Tự động / Thủ công, sơ đồ SVG & nhật ký 8 sự kiện</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 01 -->
+    <!-- SECTION 01: CHEMISTRY & UPCYCLING -->
     <section id="sec-01" class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div class="mb-7">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-300">Mục 01 • Cơ sở Hóa học Xanh & Cộng sinh Aquaponics</span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1.5">Tái chế Nâng cấp Nhựa (Upcycling) kết hợp Chu trình Nitơ</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-300">Mục 01 • Trọng tâm Hóa học Lớp 12 (Polime & Hóa học Xanh)</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1.5">Tái sử dụng Vật liệu Nhựa (Upcycling) trong Thiết kế Vườn Sinh Thái</h2>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-6">
         <div class="glass-card rounded-3xl p-6">
-          <h3 class="font-display font-bold text-xl text-rose-300 mb-2.5">1. Tái sinh rác nhựa gia dụng</h3>
+          <h3 class="font-display font-bold text-xl text-rose-300 mb-2.5">1. Bản chất Polime & Rác thải nhựa</h3>
           <p class="text-slate-300 text-sm leading-relaxed">
-            Chai nhựa PET (#1), nắp nhựa HDPE (#2) và nĩa nhựa dùng một lần mất từ <strong class="text-white">450–1.000 năm</strong> để phân hủy tự nhiên. Mô hình tận dụng 100% vật liệu này làm bể cá trong suốt, 4 tầng chén thác tạo oxy, khay hồi lưu và hàng rào nĩa nhựa bao quanh luống rau — không cần nung chảy tốn nhiệt năng.
+            Chai nhựa xanh <strong class="text-white">PET (Polyetylen terephtalat)</strong>, nắp chai <strong class="text-white">HDPE (Polietilen tỉ trọng cao)</strong> và khay nhựa PP có mạch cacbon bền vững, khó bị vi sinh vật phân hủy (tồn tại <strong class="text-white">450–1.000 năm</strong>). Thay vì đốt sinh khí độc ($\text{CO}, \text{HCl}$, dioxin) hoặc nung chảy tốn nhiệt năng, mô hình áp dụng tái sử dụng trực tiếp để giữ nguyên cấu trúc polime.
           </p>
         </div>
         <div class="glass-card rounded-3xl p-6">
-          <h3 class="font-display font-bold text-xl text-emerald-300 mb-2.5">2. Chu trình dinh dưỡng Cá – Rau</h3>
+          <h3 class="font-display font-bold text-xl text-emerald-300 mb-2.5">2. Tính trơ hóa học & Ứng dụng tạo hình</h3>
           <p class="text-slate-300 text-sm leading-relaxed">
-            Chất thải từ hồ cá (amoniac $\text{NH}_3 / \text{NH}_4^+$) được vi sinh vật nitrat hóa chuyển hóa thành nitrit và nitrat ($\text{NO}_3^-$) — nguồn phân đạm tự nhiên cho rau xanh. Khi nước tưới thấm qua vùng đất và bộ rễ, cây hấp thu dưỡng chất và trả lại dòng nước sạch hồi lưu về hồ cá.
+            Nhựa PET và HDPE không phản ứng với nước, phân khoáng trong đất và axit yếu ở nhiệt độ thường (20–35°C), hoàn toàn không thấm nước. Nhờ đặc tính nhẹ, dẻo dai và cách điện tốt, vật liệu nhựa tái chế được gia công thành khay chia 2 ngăn, tháp chai xanh 4 bậc nắp đổ nước, hàng rào viền luống và hoa thủ công trang trí.
           </p>
         </div>
         <div class="glass-card rounded-3xl p-6">
-          <h3 class="font-display font-bold text-xl text-sky-300 mb-2.5">3. An toàn vật liệu & Vi nhựa</h3>
+          <h3 class="font-display font-bold text-xl text-sky-300 mb-2.5">3. Phạm vi Sinh thái & Hạn chế Vi nhựa</h3>
           <p class="text-slate-300 text-sm leading-relaxed">
-            Nhựa PET/HDPE bền trơ ở nhiệt độ thường (20–35°C) khi đặt nơi thoáng mát, tránh nắng gắt kéo dài. Toàn bộ vết cắt được bo mịn và rửa sạch trước khi thả cá, trồng rau; khi kết thúc vòng đời trưng bày sẽ phân tách mạch điện tử để tái sử dụng và gửi vỏ nhựa về điểm tái chế.
+            Hồ nước bên trái tạo cảnh quan và cấp nước tưới cho luống đất bên phải (không có đường thu hồi tuần hoàn từ đất về hồ và sử dụng cá giả minh họa nên đây là <strong class="text-white">vườn tưới sinh thái kết hợp hồ trang trí</strong>, chưa phải hệ Aquaponics khép kín). Toàn bộ mép cắt nhựa được bo nhẵn và vệ sinh sạch trước khi trồng cây.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 02 (CORE): 3D 360° AQUAPONICS MODEL & LIVE CONTROL -->
+    <!-- SECTION 02 (CORE): 3D 360° REALISTIC MODEL & LIVE ESP8266 WEB CONTROL -->
     <section id="sec-02" class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div class="mb-6 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-sky-300">Mục 02 • Phòng trưng bày 3D 360° & Giả lập ESP8266</span>
-          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1.5">Mô hình Aquaponics 3D Tương tác Trực tiếp</h2>
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-300">Mục 02 • Phòng trưng bày 3D 360° & Giả lập Giao diện ESP8266</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1.5">Mô hình 3D 360° Khớp 100% Sản phẩm Thực tế</h2>
           <p class="text-slate-300 mt-2 max-w-3xl text-sm sm:text-base">
-            Xoay 360° quan sát hồ cá bơi lội, thác nước 4 tầng tạo oxy, hàng rào nĩa nhựa, dòng lọc hồi lưu qua rễ rau, cảm biến nhiệt đất DS18B20, đèn LED Grow Light và mở nắp <strong class="text-amber-300">Hộp đen chống nước</strong>!
+            Xoay 360° quan sát đúng từng chi tiết: khay nhựa trong chia 2 khu, hồ nước xanh có sỏi ghi tên thành viên và cá giả trang trí, trụ chai xanh cắm hoa phượng đỏ cùng 4 bậc nắp chai đổ thác, vòi phun xoay vòng đỏ-vàng dẫn ống mềm, 3 mảnh đất ngăn bởi sỏi trắng trồng đậu đen – đậu xanh – hoa, hàng rào nâu tái chế và hoa thủ công viền khay!
           </p>
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <button id="btn-toggle-lid" type="button" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-amber-400/20 text-amber-200 border border-amber-400/45 hover:bg-amber-400/30 transition">
-            <span id="lid-btn-label">Mở nắp Hộp đen</span>
-          </button>
           <button id="btn-autorotate" type="button" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sky-500/25 text-sky-200 border border-sky-400/45 hover:bg-sky-500/35 transition">
             Tự xoay 360°: BẬT
           </button>
@@ -236,27 +233,24 @@
       </div>
 
       <div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
-        <!-- LEFT: 3D Viewport + Inspector + Live Chart (8 cols) -->
+        <!-- LEFT: 3D Viewport + Inspector + Live SVG Diagram (8 cols) -->
         <div class="xl:col-span-8 flex flex-col gap-4">
           <div id="viewport-frame" class="glass-card rounded-3xl p-2.5 sm:p-3 relative overflow-hidden">
-            <div id="viewer-3d" class="relative w-full h-[390px] sm:h-[500px] lg:h-[540px] rounded-2xl overflow-hidden border border-sky-400/20">
-              <!-- Live Telemetry HUD -->
+            <div id="viewer-3d" class="relative w-full h-[400px] sm:h-[510px] lg:h-[550px] rounded-2xl overflow-hidden border border-sky-400/20">
+              <!-- Live Telemetry HUD (Only real active components from PDF) -->
               <div class="absolute top-3 left-3 z-20 flex flex-wrap gap-2 pointer-events-none">
                 <div class="px-3 py-1.5 rounded-xl bg-slate-950/80 backdrop-blur-md border border-emerald-400/30 text-xs flex items-center gap-1.5">
                   <span id="hud-moist-dot" class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                  <span class="text-slate-300">Ẩm đất:</span><strong id="hud-moist-val" class="text-white">46%</strong>
-                </div>
-                <div class="px-3 py-1.5 rounded-xl bg-slate-950/80 backdrop-blur-md border border-amber-400/35 text-xs flex items-center gap-1.5">
-                  <span class="text-slate-300">Nhiệt đất (D5):</span><strong id="hud-temp-val" class="text-amber-300">28.5°C</strong>
+                  <span class="text-slate-300">Độ ẩm đất (A0):</span><strong id="hud-moist-val" class="text-white">46%</strong>
                 </div>
                 <div class="px-3 py-1.5 rounded-xl bg-slate-950/80 backdrop-blur-md border border-emerald-400/30 text-xs flex items-center gap-1.5">
-                  <span class="text-slate-300">B1:</span><strong id="hud-p1-val" class="text-slate-400">TẮT</strong>
+                  <span class="text-slate-300">Bơm 1 (Vòi xoay):</span><strong id="hud-p1-val" class="text-slate-400">TẮT</strong>
                 </div>
                 <div class="px-3 py-1.5 rounded-xl bg-slate-950/80 backdrop-blur-md border border-cyan-400/30 text-xs flex items-center gap-1.5">
-                  <span class="text-slate-300">B2 Thác:</span><strong id="hud-p2-val" class="text-sky-300">75%</strong>
+                  <span class="text-slate-300">Bơm 2 (Thác chai):</span><strong id="hud-p2-val" class="text-sky-300">75%</strong>
                 </div>
                 <div class="px-3 py-1.5 rounded-xl bg-slate-950/80 backdrop-blur-md border border-yellow-400/30 text-xs flex items-center gap-1.5">
-                  <span class="text-slate-300">LED:</span><strong id="hud-led-val" class="text-yellow-300">70%</strong>
+                  <span class="text-slate-300">LED (D7):</span><strong id="hud-led-val" class="text-yellow-300">70%</strong>
                 </div>
               </div>
 
@@ -264,11 +258,6 @@
               <div class="absolute top-3 right-3 z-20 flex flex-col gap-1.5">
                 <button id="btn-zoom-in" type="button" class="w-9 h-9 rounded-xl bg-slate-950/80 border border-white/20 text-white font-bold hover:bg-sky-500/30 transition">+</button>
                 <button id="btn-zoom-out" type="button" class="w-9 h-9 rounded-xl bg-slate-950/80 border border-white/20 text-white font-bold hover:bg-sky-500/30 transition">−</button>
-              </div>
-
-              <!-- Alert Banner -->
-              <div id="hud-alert-badge" class="hidden absolute bottom-3 right-3 z-20 px-3 py-1.5 rounded-xl bg-rose-600/85 backdrop-blur-md border border-rose-300 text-xs font-bold text-white alert-blink">
-                CẢNH BÁO ĐỎ: Đã gửi Email tới nguyenthetai0309@gmail.com
               </div>
 
               <div class="absolute bottom-3 left-3 z-20 px-3 py-1.5 rounded-xl bg-slate-950/70 backdrop-blur-md border border-white/15 text-[11px] text-slate-300 pointer-events-none">
@@ -279,94 +268,117 @@
 
           <!-- Part Focus Inspector -->
           <div class="glass-card rounded-3xl p-5">
-            <h3 class="font-display font-bold text-base text-white mb-3">Soi cận cảnh từng cụm cấu trúc Aquaponics</h3>
+            <h3 class="font-display font-bold text-base text-white mb-3">Soi cận cảnh từng cụm chi tiết trên Mô hình thực tế</h3>
             <div class="flex flex-wrap gap-2 mb-4">
               <button data-part="overview" class="part-btn px-3 py-2 rounded-xl text-xs font-bold bg-sky-500/35 text-white border border-sky-400/70">Toàn cảnh 360°</button>
-              <button data-part="fishpond" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-200 border border-white/15 hover:bg-white/10">Hồ cá & Thác 4 tầng</button>
-              <button data-part="veggies" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-200 border border-white/15 hover:bg-white/10">Luống rau & Hàng rào nĩa nhựa</button>
-              <button data-part="drip" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-200 border border-white/15 hover:bg-white/10">Ống tưới nhỏ giọt & 2 Bơm</button>
-              <button data-part="sensors" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-200 border border-white/15 hover:bg-white/10">Cảm biến Ẩm (A0) & DS18B20 (D5)</button>
-              <button data-part="led" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-yellow-500/15 text-yellow-200 border border-yellow-400/35 hover:bg-yellow-500/25">Đèn LED Grow Light (D7)</button>
-              <button data-part="blackbox" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-amber-500/15 text-amber-200 border border-amber-400/35 hover:bg-amber-500/25">Hộp đen mạch ESP8266</button>
+              <button data-part="tower" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-200 border border-white/15 hover:bg-white/10">Trụ chai xanh & Thác 4 nắp</button>
+              <button data-part="pond" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-200 border border-white/15 hover:bg-white/10">Hồ trang trí & Sỏi tên nhóm</button>
+              <button data-part="sprinkler" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-200 border border-white/15 hover:bg-white/10">Vòi phun xoay vòng & Ống mềm</button>
+              <button data-part="garden" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 text-slate-200 border border-white/15 hover:bg-white/10">Vườn 3 mảnh, Hàng rào & Hoa</button>
+              <button data-part="sensor" class="part-btn px-3 py-2 rounded-xl text-xs font-semibold bg-amber-500/15 text-amber-200 border border-amber-400/35 hover:bg-amber-500/25">Cảm biến độ ẩm đất (A0)</button>
             </div>
             <div class="glass-panel rounded-2xl p-4 border-l-4 border-l-emerald-400">
               <div class="flex flex-wrap items-center gap-2 mb-1">
-                <span id="part-tag" class="px-2 py-0.5 rounded-md text-[11px] font-bold uppercase bg-emerald-400/20 text-emerald-300">Tổng thể Aquaponics</span>
-                <h4 id="part-title" class="font-display font-bold text-base text-white">Hệ sinh thái Hồ cá – Thác tạo oxy – Luống rau lọc hồi lưu</h4>
+                <span id="part-tag" class="px-2 py-0.5 rounded-md text-[11px] font-bold uppercase bg-emerald-400/20 text-emerald-300">Tổng thể mô hình</span>
+                <h4 id="part-title" class="font-display font-bold text-base text-white">Khay nhựa chia 2 khu: Hồ trang trí (Trái) & Vườn tưới tự động (Phải)</h4>
               </div>
               <p id="part-desc" class="text-sm text-slate-300 leading-relaxed">
-                Khay đế chung hứng nước hồi lưu chia 2 khu vực: nửa trái là hồ cá sinh thái cùng thác nước 4 tầng tái chế tạo oxy hòa tan; nửa phải là luống rau xanh quây hàng rào nĩa nhựa, tưới nhỏ giọt bằng nước hồ cá và lọc sạch qua tầng rễ quay lại hồ.
+                Khay nhựa trong suốt kích thước lớn chia 2 ngăn rõ rệt: bên trái là hồ nước xanh trang trí với thác chai nhựa đổ bậc thang; bên phải là khu vườn đất trồng chia 3 mảnh bằng dải sỏi trắng, bao quanh bởi hàng rào tái chế nâu và hoa thủ công sặc sỡ.
               </p>
             </div>
           </div>
 
-          <!-- Real-Time Dual Parameter Chart + CSV Export -->
+          <!-- Live SVG Flow Diagram & Event Log (Matching PDF Section 04: SVG diagram + 8-event log, NO CSV/chart) -->
           <div class="glass-card rounded-3xl p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div>
-                <h3 class="font-display font-bold text-base text-white">Biểu đồ đa thông số thời gian thực (Mô phỏng Web ESP8266)</h3>
-                <p class="text-xs text-slate-400"><span class="text-emerald-300 font-semibold">Xanh ngọc:</span> Độ ẩm đất (%) · <span class="text-amber-300 font-semibold">Cam:</span> Nhiệt độ đất DS18B20 (°C)</p>
+                <h3 class="font-display font-bold text-base text-white">Sơ đồ Nguyên lý Hoạt động Trực quan (Live SVG trên Web ESP8266)</h3>
+                <p class="text-xs text-slate-400">Hiển thị trạng thái 2 kênh bơm độc lập và nhật ký 8 sự kiện gần nhất theo đúng phần mềm thực tế</p>
               </div>
-              <button id="btn-export-csv" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-500/25 text-emerald-200 border border-emerald-400/45 hover:bg-emerald-500/35 transition">
-                ⬇ Tải file CSV thực nghiệm
-              </button>
             </div>
-            <canvas id="sim-chart" width="760" height="170" class="w-full h-[170px] rounded-xl bg-slate-950/75 border border-white/10"></canvas>
+            <svg viewBox="0 0 640 185" class="w-full h-auto rounded-xl bg-slate-950/80 border border-white/10 p-2 mb-3">
+              <rect x="16" y="14" width="608" height="156" rx="14" fill="#081626" stroke="#334155" stroke-width="2"/>
+              <!-- Left Pond -->
+              <rect x="28" y="64" width="276" height="94" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2"/>
+              <text x="40" y="82" fill="#7dd3fc" font-size="11" font-weight="bold">HỒ TRANG TRÍ (CÁ GIẢ & SỎI TÊN)</text>
+              <!-- Green Bottle & 4 Caps -->
+              <rect x="228" y="22" width="34" height="42" rx="6" fill="#15803d" stroke="#4ade80"/>
+              <rect x="192" y="34" width="28" height="9" rx="3" fill="#166534" stroke="#86efac"/>
+              <rect x="164" y="48" width="28" height="9" rx="3" fill="#166534" stroke="#86efac"/>
+              <rect x="136" y="62" width="28" height="9" rx="3" fill="#1f2937" stroke="#94a3b8"/>
+              <rect x="108" y="76" width="28" height="9" rx="3" fill="#1f2937" stroke="#94a3b8"/>
+              <!-- Right Garden -->
+              <rect x="316" y="64" width="296" height="94" rx="10" fill="#452715" stroke="#a16207" stroke-width="2"/>
+              <text x="328" y="82" fill="#fde047" font-size="11" font-weight="bold">VƯỜN 3 MẢNH (ĐẬU ĐEN · ĐẬU XANH · HOA)</text>
+              <circle cx="375" cy="115" r="14" fill="#16a34a"/><circle cx="458" cy="112" r="17" fill="#22c55e"/><circle cx="545" cy="110" r="19" fill="#15803d"/>
+              <!-- 2 Pumps -->
+              <rect x="215" y="130" width="34" height="20" rx="4" fill="#0f172a" stroke="#38bdf8"/><text x="224" y="144" fill="#38bdf8" font-size="10" font-weight="bold">B2</text>
+              <rect x="258" y="130" width="34" height="20" rx="4" fill="#0f172a" stroke="#34d399"/><text x="267" y="144" fill="#34d399" font-size="10" font-weight="bold">B1</text>
+              <!-- Pipes -->
+              <polyline id="svg-wf-pipe" points="232,130 232,38 220,38" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="8 5"/>
+              <polyline id="svg-wf-drop" points="192,38 164,52 136,66 108,80 96,120" fill="none" stroke="#7dd3fc" stroke-width="4" stroke-dasharray="6 5"/>
+              <polyline id="svg-ir-pipe" points="275,130 275,54 395,95" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="8 5"/>
+              <!-- Rotary Sprinkler Head -->
+              <rect x="386" y="88" width="16" height="10" rx="2" fill="#ef4444"/>
+              <rect x="402" y="89" width="22" height="8" rx="2" fill="#facc15"/>
+            </svg>
+            <div class="bg-slate-950/75 rounded-xl p-3 border border-white/10">
+              <div class="text-xs font-bold text-sky-300 mb-1.5">Nhật ký hoạt động (8 sự kiện gần nhất):</div>
+              <div id="event-log-list" class="space-y-1 text-xs text-slate-300 max-h-28 overflow-y-auto"></div>
+            </div>
           </div>
         </div>
 
-        <!-- RIGHT: Simulation Controls (4 cols) -->
+        <!-- RIGHT: Simulation Controls (Matching PDF Section 04 features 100%) (4 cols) -->
         <div class="xl:col-span-4 flex flex-col gap-4">
 
           <!-- Control Mode & Pump 1 -->
           <div class="glass-card rounded-3xl p-5">
             <div class="flex items-center justify-between mb-3">
               <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">Bơm 1 (Tưới nhỏ giọt • Relay D1)</span>
-                <h3 class="font-display font-bold text-lg text-white">Điều khiển Toàn quyền</h3>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">Bơm 1 (Vòi phun xoay vòng • Relay D1)</span>
+                <h3 class="font-display font-bold text-lg text-white">Chế độ Tưới & Điều khiển</h3>
               </div>
               <span id="sim-mode-badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-500/25 text-amber-200 border border-amber-400/40">THỦ CÔNG</span>
             </div>
 
             <div class="grid grid-cols-2 gap-2 mb-3">
-              <button id="btn-mode-manual" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-amber-500/30 text-white border border-amber-400/60 transition">THỦ CÔNG (Toàn quyền)</button>
-              <button id="btn-mode-auto" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-white/5 text-slate-300 border border-white/15 hover:bg-white/10 transition">TỰ ĐỘNG Thông minh</button>
+              <button id="btn-mode-manual" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-amber-500/30 text-white border border-amber-400/60 transition">THỦ CÔNG</button>
+              <button id="btn-mode-auto" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-white/5 text-slate-300 border border-white/15 hover:bg-white/10 transition">TỰ ĐỘNG (≤35% / ≥55%)</button>
             </div>
 
-            <div class="grid grid-cols-2 gap-2 mb-4">
-              <button id="btn-p1-on" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-emerald-500/25 text-emerald-200 border border-emerald-400/50 hover:bg-emerald-500/40 transition">BẬT BƠM 1 NGAY</button>
+            <div class="grid grid-cols-2 gap-2 mb-3">
+              <button id="btn-p1-on" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-emerald-500/25 text-emerald-200 border border-emerald-400/50 hover:bg-emerald-500/40 transition">BẬT BƠM 1</button>
               <button id="btn-p1-off" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-rose-500/25 text-rose-200 border border-rose-400/50 hover:bg-rose-500/40 transition">TẮT BƠM 1</button>
-              <button id="btn-demo-3s" type="button" class="col-span-2 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-teal-400 to-emerald-400 text-slate-950 hover:brightness-110 transition">💧 Tưới thử 3 giây (Demo thuyết trình)</button>
+              <button id="btn-demo-3s" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-teal-400 to-emerald-400 text-slate-950 hover:brightness-110 transition">💧 Chạy thử 3 giây</button>
+              <button id="btn-unlock" type="button" class="py-2.5 rounded-xl text-xs font-bold bg-white/10 text-slate-200 border border-white/20 hover:bg-white/15 transition">🔓 Mở khóa an toàn</button>
             </div>
 
-            <!-- Moisture & Soil Temp Sliders -->
+            <!-- Soil Moisture Sensor (A0) & Calibration -->
             <div class="space-y-3 mb-3">
               <div>
                 <div class="flex justify-between text-xs mb-1">
-                  <span class="text-slate-300">Độ ẩm đất (A0)</span>
+                  <span class="text-slate-300">Độ ẩm đất cảm biến A0</span>
                   <strong id="moist-lbl" class="text-emerald-300">46%</strong>
                 </div>
                 <input id="moist-slider" type="range" min="0" max="100" value="46" class="cosmic-slider" />
+                <div class="text-[11px] text-slate-400 mt-1">Tự động: Bật khi ≤ 35%, Dừng khi ≥ 55% (Tối đa 8s/lượt, nghỉ 5s)</div>
               </div>
-              <div>
-                <div class="flex justify-between text-xs mb-1">
-                  <span class="text-slate-300">Nhiệt độ đất DS18B20 (D5)</span>
-                  <strong id="temp-lbl" class="text-amber-300">28.5°C</strong>
-                </div>
-                <input id="temp-slider" type="range" min="18" max="42" step="0.5" value="28.5" class="cosmic-slider" />
-                <div class="text-[11px] text-slate-400 mt-0.5">≥ 31°C: Tăng oxy thác (Auto) · ≥ 35°C: Cảnh báo nóng đất</div>
+              <div class="grid grid-cols-2 gap-2">
+                <button id="btn-cal-dry" type="button" class="py-2 rounded-xl text-xs font-bold bg-amber-500/20 text-amber-200 border border-amber-400/40 hover:bg-amber-500/30 transition">Lưu mốc KHÔ (<span id="dry-raw-lbl">980</span>)</button>
+                <button id="btn-cal-wet" type="button" class="py-2 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-200 border border-sky-400/40 hover:bg-sky-500/30 transition">Lưu mốc ƯỚT (<span id="wet-raw-lbl">450</span>)</button>
               </div>
             </div>
 
             <div class="p-3 rounded-2xl bg-slate-950/75 border border-white/10 text-xs text-sky-200 leading-relaxed" id="sim-status-text">
-              Chế độ THỦ CÔNG: Bạn có thể bật/tắt Bơm 1, Bơm 2 và Đèn LED bất kỳ lúc nào.
+              Chế độ THỦ CÔNG: Chủ động bật/tắt Bơm 1 vòi xoay vòng và Bơm 2 cụm nước trang trí.
             </div>
           </div>
 
-          <!-- Pump 2 Waterfall & Eco / Night Mode -->
+          <!-- Pump 2 Decorative Waterfall & Night Mode -->
           <div class="glass-card rounded-3xl p-5">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300">Bơm 2 (Thác tạo oxy 4 tầng • MOSFET D2)</span>
-            <h3 class="font-display font-bold text-lg text-white mb-3">Điều tốc Thác & Sinh thái</h3>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300">Bơm 2 (Cụm nước trang trí • MOSFET PWM D2)</span>
+            <h3 class="font-display font-bold text-lg text-white mb-3">Thác Chai Xanh & Nắp Nhựa</h3>
 
             <div class="grid grid-cols-3 gap-2 mb-3">
               <button data-wf="0" class="wf-btn py-2 rounded-xl text-xs font-bold bg-white/5 text-slate-300 border border-white/15">Tắt</button>
@@ -376,7 +388,7 @@
 
             <div class="mb-3">
               <div class="flex justify-between text-xs mb-1">
-                <span class="text-slate-300">Công suất PWM cài đặt</span>
+                <span class="text-slate-300">Công suất PWM Bơm 2 (30–100%)</span>
                 <strong id="pwm-lbl" class="text-sky-300">75%</strong>
               </div>
               <input id="pwm-slider" type="range" min="30" max="100" value="75" class="cosmic-slider" />
@@ -384,99 +396,94 @@
 
             <div class="space-y-2 text-xs">
               <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-900/60 border border-white/10 cursor-pointer">
-                <span>Chế độ Sinh thái (Tăng oxy khi nóng)</span>
-                <input id="chk-eco" type="checkbox" checked class="w-4 h-4 accent-emerald-400" />
-              </label>
-              <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-900/60 border border-white/10 cursor-pointer">
-                <span>Chế độ Ban đêm êm ái (Giảm còn 40%)</span>
-                <input id="chk-night" type="checkbox" class="w-4 h-4 accent-sky-400" />
-              </label>
-              <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-900/60 border border-white/10 cursor-pointer">
-                <span>Nhường nguồn pin 3×AA khi Bơm 1 tưới</span>
+                <span>Tạm dừng Bơm 2 khi Bơm 1 tưới (Giảm tải pin 3×AA)</span>
                 <input id="chk-share" type="checkbox" checked class="w-4 h-4 accent-amber-400" />
+              </label>
+              <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-900/60 border border-white/10 cursor-pointer">
+                <span>Giới hạn ban đêm 22:00–06:00 (Còn 35%)</span>
+                <input id="chk-night" type="checkbox" class="w-4 h-4 accent-sky-400" />
               </label>
             </div>
           </div>
 
-          <!-- LED Grow Light & Alert Test -->
+          <!-- LED PWM & Emergency Stop -->
           <div class="glass-card rounded-3xl p-5">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-yellow-300">Đèn LED Grow Light (D7) & Cảnh báo</span>
-            <h3 class="font-display font-bold text-lg text-white mb-3">Chiếu sáng & Cảnh báo Đa kênh</h3>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-yellow-300">Khối chiếu sáng (Chân D7 PWM)</span>
+            <h3 class="font-display font-bold text-lg text-white mb-3">Điều chỉnh LED & Dừng Khẩn Cấp</h3>
+
+            <div class="grid grid-cols-3 gap-2 mb-3">
+              <button data-led="0" class="led-btn py-2 rounded-xl text-xs font-bold bg-white/5 text-slate-300 border border-white/15">Tắt</button>
+              <button data-led="1" class="led-btn py-2 rounded-xl text-xs font-bold bg-yellow-500/30 text-yellow-100 border border-yellow-400/60">Thủ công</button>
+              <button data-led="2" class="led-btn py-2 rounded-xl text-xs font-bold bg-white/5 text-slate-300 border border-white/15">Lịch 06h–20h</button>
+            </div>
 
             <div class="mb-3">
               <div class="flex justify-between text-xs mb-1">
-                <span class="text-slate-300">Độ sáng đèn LED Grow Light PWM</span>
+                <span class="text-slate-300">Độ sáng LED PWM (qua điện trở hạn dòng)</span>
                 <strong id="led-lbl" class="text-yellow-300">70%</strong>
               </div>
               <input id="led-slider" type="range" min="0" max="100" value="70" class="cosmic-slider" />
             </div>
 
-            <div class="grid grid-cols-2 gap-2">
-              <button id="btn-sim-water" type="button" class="py-2.5 px-2 rounded-xl text-xs font-bold bg-rose-500/20 text-rose-200 border border-rose-400/45 hover:bg-rose-500/35 transition">
-                ⚠ Mô phỏng hết nước
-              </button>
-              <button id="btn-test-mail" type="button" class="py-2.5 px-2 rounded-xl text-xs font-bold bg-sky-500/20 text-sky-200 border border-sky-400/45 hover:bg-sky-500/35 transition">
-                ✉ Test gửi Email
-              </button>
-            </div>
-            <p class="text-[11px] text-slate-400 mt-2">Email nhận cảnh báo: <strong class="text-slate-200">nguyenthetai0309@gmail.com</strong> (chống spam 15 phút).</p>
+            <button id="btn-stop-all" type="button" class="w-full py-2.5 px-3 rounded-xl text-xs font-bold bg-rose-600/30 text-rose-200 border border-rose-400/50 hover:bg-rose-600/45 transition">
+              🛑 DỪNG KHẨN CẤP CẢ 2 BƠM
+            </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 03: STRUCTURE -->
+    <!-- SECTION 03: STRUCTURE & MATERIALS (EXACTLY FROM PDF SECTION 02 & 05) -->
     <section id="sec-03" class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div class="mb-7">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-300">Mục 03 • Cấu trúc Phần cứng & Tái chế</span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1.5">Giữ nguyên 2 Bơm độc lập + Nâng cấp Cảm biến & LED</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-300">Mục 03 • Cấu trúc Mô hình & Danh mục Linh kiện</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1.5">Tái chế Vật liệu Nhựa & Hệ thống Điện tử ESP8266</h2>
       </div>
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div class="glass-card rounded-3xl p-6">
-          <h3 class="font-display font-bold text-xl text-emerald-300 mb-4">Nhóm 1: Khung Aquaponics Tái chế từ Nhựa</h3>
+          <h3 class="font-display font-bold text-xl text-emerald-300 mb-4">Nhóm 1: Bố cục Vật liệu Tái chế & Cảnh quan</h3>
           <ul class="space-y-2.5 text-sm text-slate-300">
-            <li><strong class="text-white">• Hồ cá trong suốt (Nửa trái):</strong> Nuôi cá cảnh nhỏ, đáy rải sỏi và cây thủy sinh cung cấp nguồn dinh dưỡng tự nhiên.</li>
-            <li><strong class="text-white">• Thác tạo oxy 4 tầng nắp nhựa:</strong> 4 nắp/chén nhựa tròn xếp bậc thang gắn trên ống nhựa trong giúp khuấy trộn dòng chảy bổ sung oxy hòa tan.</li>
-            <li><strong class="text-white">• Hàng rào nĩa nhựa tái chế (Nửa phải):</strong> Các chiếc nĩa nhựa xếp đều bao quanh luống rau xà lách, tạo vách giữ đất thoáng khí, không mục ẩm.</li>
-            <li><strong class="text-white">• Khay đế hồi lưu chung:</strong> Nước sau khi tưới thấm qua rễ cây được lọc sạch cặn bẩn và chảy ngược về hồ cá khép kín.</li>
+            <li><strong class="text-white">• Khu hồ nước (Bên trái):</strong> Bể nhựa trong lót nền xanh tạo mặt nước, trang trí cây giả, cá giả minh họa sinh thái và các viên sỏi ghi tên thành viên nhóm.</li>
+            <li><strong class="text-white">• Trụ chai xanh & Thác 4 nắp nhựa:</strong> Chai nhựa xanh lá dựng đứng gắn hoa thủ công và cụm hoa phượng đỏ trên đỉnh; 4 nắp chai nhựa (2 xanh lá, 2 đen) xếp bậc thang tạo dòng nước chảy trang trí.</li>
+            <li><strong class="text-white">• Khu vườn 3 mảnh (Bên phải):</strong> Đất trồng chia thành 3 mảnh tương đối bằng nhau bằng dải sỏi trắng, trồng một hàng đậu đen, một hàng đậu xanh, cây hoa và cây lá xanh tạo tầng cao.</li>
+            <li><strong class="text-white">• Hàng rào tái chế & Sỏi viền:</strong> Hàng rào nhựa sơn nâu bao quanh luống đất, kết hợp sỏi trắng lớn và hoa thủ công sắc hồng, cam, tím tạo điểm nhấn.</li>
           </ul>
         </div>
         <div class="glass-card rounded-3xl p-6">
-          <h3 class="font-display font-bold text-xl text-sky-300 mb-4">Nhóm 2: Hộp đen Chống nước & Mạch 2 Bơm</h3>
+          <h3 class="font-display font-bold text-xl text-sky-300 mb-4">Nhóm 2: Sơ đồ Đấu nối Phần cứng & Nguồn điện</h3>
           <ul class="space-y-2.5 text-sm text-slate-300">
-            <li><strong class="text-white">• Trong Hộp đen có nắp kín:</strong> NodeMCU ESP8266, Module Relay 5V (`D1` tiếp điểm `NC` cho Bơm 1) và Module MOSFET XY-MOS (`D2` PWM 1 kHz cho Bơm 2).</li>
-            <li><strong class="text-white">• Đặt chìm trong hồ cá:</strong> 2 máy bơm mini DC độc lập — Bơm 1 dẫn ống tưới nhỏ giọt sang luống rau, Bơm 2 đẩy nước lên đỉnh thác 4 tầng.</li>
-            <li><strong class="text-white">• Cắm vào đất trồng rau:</strong> Cảm biến độ ẩm đất 2 que (`A0`) và <strong class="text-amber-300">1 cảm biến nhiệt độ DS18B20 (`D5`)</strong> kèm điện trở kéo lên 4,7kΩ.</li>
-            <li><strong class="text-white">• Chiếu sáng & Nguồn ngoài:</strong> Đèn LED Grow Light (`D7` PWM qua điện trở hạn dòng), hộp pin 3×AA (4,5V) đặt ngoài và nguồn USB 5V nuôi riêng ESP8266.</li>
+            <li><strong class="text-white">• NodeMCU ESP8266 & Cảm biến độ ẩm (A0):</strong> Đọc tín hiệu analog `0–1023`, lấy trung bình 10 lần và quy đổi theo hai mốc `KHO` và `UOT` lưu trong EEPROM.</li>
+            <li><strong class="text-white">• Kênh tưới vườn – Relay 1 kênh (`D1`) & Bơm 1:</strong> Đóng/ngắt Bơm 1 DC dẫn nước qua ống mềm trong suốt tới <strong class="text-amber-300">vòi phun xoay vòng</strong> (đầu đỏ-vàng) tỏa nước đều trên luống (không dùng đầu nhỏ giọt).</li>
+            <li><strong class="text-white">• Kênh nước trang trí – MOSFET XY-MOS (`D2`) & Bơm 2:</strong> Điều tốc PWM ~1 kHz (30–100%, khởi động tối đa 250 ms) bơm nước qua ống trang trí chấm màu lên thác chai xanh.</li>
+            <li><strong class="text-white">• LED (`D7`) & Nguồn 3 pin AA (4,5V):</strong> Chân `D7` xuất PWM 0–100% qua điện trở hạn dòng; hệ thống dùng hộp 3 pin AA 1,5V mắc nối tiếp (hoặc adapter 5V DC thay thế).</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 04: 5 STEPS -->
+    <!-- SECTION 04: 4 CALIBRATION & DEMO STEPS (FROM PDF SECTION 06) -->
     <section id="sec-04" class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div class="mb-7">
-        <span class="text-xs font-bold uppercase tracking-widest text-sky-300">Mục 04 • Thực hành Chế tạo</span>
-        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1.5">Quy trình 5 Bước Thi công & Tích hợp IoT</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-sky-300">Mục 04 • Thực hành Vận hành</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1.5">Quy trình 4 Bước Hiệu chuẩn Chống úng & Trình diễn</h2>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
-        <div class="glass-card rounded-3xl p-5"><div class="text-emerald-300 font-display font-extrabold text-xl mb-2">01</div><h3 class="font-bold text-white mb-1.5">Phân loại & Vệ sinh nhựa</h3><p class="text-xs text-slate-300">Rửa sạch hộp nhựa, nắp chén, nĩa nhựa tái chế; bo nhẵn mép cắt tránh phát tán vi nhựa ra môi trường.</p></div>
-        <div class="glass-card rounded-3xl p-5"><div class="text-sky-300 font-display font-extrabold text-xl mb-2">02</div><h3 class="font-bold text-white mb-1.5">Dựng Hồ cá & Thác 4 tầng</h3><p class="text-xs text-slate-300">Gắn 4 bậc nắp nhựa so le quanh trụ ống dẫn nước trên hồ cá, đặt sỏi lọc và cây thủy sinh.</p></div>
-        <div class="glass-card rounded-3xl p-5"><div class="text-teal-300 font-display font-extrabold text-xl mb-2">03</div><h3 class="font-bold text-white mb-1.5">Xếp hàng rào nĩa & Luống rau</h3><p class="text-xs text-slate-300">Quây nĩa nhựa quanh khay trồng rau có khe thoát đáy hồi lưu về hồ; đi ống chia nhánh tưới nhỏ giọt.</p></div>
-        <div class="glass-card rounded-3xl p-5"><div class="text-amber-300 font-display font-extrabold text-xl mb-2">04</div><h3 class="font-bold text-white mb-1.5">Đấu mạch & Đóng Hộp đen</h3><p class="text-xs text-slate-300">Giữ nguyên mạch 2 bơm cũ, cắm thêm 1 DS18B20 (`D5`) vào đất và đèn LED (`D7`); đặt gọn mạch vào hộp đen kín.</p></div>
-        <div class="glass-card rounded-3xl p-5"><div class="text-violet-300 font-display font-extrabold text-xl mb-2">05</div><h3 class="font-bold text-white mb-1.5">Hiệu chuẩn & Xuất CSV</h3><p class="text-xs text-slate-300">Kết nối Wi-Fi `STEM Hóa`, lưu mốc Khô/Ướt, kiểm thử Thủ công toàn quyền và tải dữ liệu thực nghiệm CSV.</p></div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div class="glass-card rounded-3xl p-5"><div class="text-emerald-300 font-display font-extrabold text-xl mb-2">01</div><h3 class="font-bold text-white mb-1.5">Kiểm tra mô hình & đường nước</h3><p class="text-xs text-slate-300">Đặt 2 bơm đúng vị trí, kiểm tra mực nước hồ, bảo đảm ống mềm không gập và vòi phun xoay vòng hướng đúng vào khu đất trồng.</p></div>
+        <div class="glass-card rounded-3xl p-5"><div class="text-sky-300 font-display font-extrabold text-xl mb-2">02</div><h3 class="font-bold text-white mb-1.5">Cấp nguồn & truy cập Web</h3><p class="text-xs text-slate-300">Lắp hộp 3 pin AA (4,5V) hoặc adapter 5V ổn định; kết nối điện thoại vào Wi-Fi `STEM Hóa` (pass `123456789`) và mở `http://192.168.4.1`.</p></div>
+        <div class="glass-card rounded-3xl p-5"><div class="text-amber-300 font-display font-extrabold text-xl mb-2">03</div><h3 class="font-bold text-white mb-1.5">Hiệu chuẩn mốc KHÔ – ƯỚT</h3><p class="text-xs text-slate-300">Chọn chế độ Thủ công; cắm đầu dò A0 vào đất khô bấm `LƯU MỐC KHO`, sau đó cắm vào đất ẩm phù hợp bấm `LƯU MỐC UOT`.</p></div>
+        <div class="glass-card rounded-3xl p-5"><div class="text-violet-300 font-display font-extrabold text-xl mb-2">04</div><h3 class="font-bold text-white mb-1.5">Trình diễn các chế độ</h3><p class="text-xs text-slate-300">Bấm chạy thử 3 giây kiểm tra vòi xoay vòng, bật Bơm 2 chạy thác trang trí, sau đó chuyển sang Tự động để minh họa tưới theo độ ẩm.</p></div>
       </div>
     </section>
 
-    <!-- SECTION 05: WI-FI & SAFETY -->
+    <!-- SECTION 05: WI-FI & SAFETY EVALUATION (FROM PDF SECTION 04 & 07) -->
     <section id="sec-05" class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div class="lg:col-span-5 glass-card rounded-3xl p-6">
-          <span class="text-xs font-bold uppercase tracking-wider text-sky-300">Truy cập Trực tiếp ESP8266</span>
-          <h3 class="font-display font-bold text-xl text-white mt-1 mb-4">Thông tin Kết nối & Cảnh báo</h3>
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-300">Truy cập Wi-Fi AP Nội bộ</span>
+          <h3 class="font-display font-bold text-xl text-white mt-1 mb-4">Thông tin Kết nối ESP8266</h3>
           <div class="space-y-2.5 text-sm">
             <div class="flex justify-between items-center p-3 rounded-2xl bg-slate-950/70 border border-white/10">
-              <span class="text-slate-400">Wi-Fi (SSID)</span>
+              <span class="text-slate-400">Tên Wi-Fi (SSID)</span>
               <div class="flex items-center gap-2"><strong class="font-mono text-white">STEM Hóa</strong><button type="button" onclick="copyText('STEM Hóa')" class="px-2 py-1 rounded-lg text-[11px] bg-sky-500/20 text-sky-200">Chép</button></div>
             </div>
             <div class="flex justify-between items-center p-3 rounded-2xl bg-slate-950/70 border border-white/10">
@@ -487,21 +494,20 @@
               <span class="text-slate-400">Địa chỉ Web</span>
               <div class="flex items-center gap-2"><strong class="font-mono text-emerald-300">http://192.168.4.1</strong><button type="button" onclick="copyText('http://192.168.4.1')" class="px-2 py-1 rounded-lg text-[11px] bg-emerald-500/20 text-emerald-200">Chép</button></div>
             </div>
-            <div class="flex justify-between items-center p-3 rounded-2xl bg-slate-950/70 border border-white/10">
-              <span class="text-slate-400">Email cảnh báo</span>
-              <strong class="font-mono text-xs text-amber-200">nguyenthetai0309@gmail.com</strong>
+            <div class="p-3 rounded-2xl bg-slate-950/70 border border-white/10 text-xs text-slate-300">
+              Hoạt động độc lập không cần Internet. Cảnh báo Email/Telegram chỉ kích hoạt khi cấu hình Wi-Fi STA và tài khoản hợp lệ.
             </div>
           </div>
         </div>
 
         <div class="lg:col-span-7 glass-card rounded-3xl p-6 border-emerald-400/30">
-          <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">An toàn Điện & Môi trường</span>
-          <h3 class="font-display font-bold text-xl text-white mt-1 mb-4">Cam kết Kỹ thuật của Nhóm 4 – 12A01</h3>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Đánh giá Giới hạn & Biện pháp An toàn</span>
+          <h3 class="font-display font-bold text-xl text-white mt-1 mb-4">Đối chiếu Thực tế & Cam kết Kỹ thuật</h3>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-300 leading-relaxed">
-            <div class="p-3.5 rounded-2xl bg-slate-950/60 border border-white/10"><strong class="text-emerald-300 block mb-1">1. Điện áp siêu thấp DC</strong>Chỉ sử dụng 4,5V–5V DC an toàn tuyệt đối cho học sinh và sinh vật thủy sinh; không dùng điện lưới 220V.</div>
-            <div class="p-3.5 rounded-2xl bg-slate-950/60 border border-white/10"><strong class="text-sky-300 block mb-1">2. Hộp đen chống nước kín</strong>Toàn bộ bo mạch đặt trong hộp đen cao hơn mặt nước hồ, tách biệt khu vực ẩm ướt.</div>
-            <div class="p-3.5 rounded-2xl bg-slate-950/60 border border-white/10"><strong class="text-amber-300 block mb-1">3. Bảo vệ cá & rễ rau</strong>Tự động tăng oxy thác khi nóng, ngắt tưới tránh sốc nhiệt đất và kiểm soát chống úng rễ chính xác.</div>
-            <div class="p-3.5 rounded-2xl bg-slate-950/60 border border-white/10"><strong class="text-violet-300 block mb-1">4. Thu hồi tái chế cuối vòng đời</strong>Tháo pin AA sau trưng bày, tái sử dụng linh kiện điện tử và thu gom nhựa PET/HDPE đúng nơi quy định.</div>
+            <div class="p-3.5 rounded-2xl bg-slate-950/60 border border-white/10"><strong class="text-emerald-300 block mb-1">1. Điện áp thấp 4,5V–5V DC</strong>Sử dụng hộp 3 pin AA 1,5V (hoặc adapter 5V ổn định), không đưa 5V vào chân 3V3/GPIO; giữ bo mạch khô ráo cao hơn mực nước.</div>
+            <div class="p-3.5 rounded-2xl bg-slate-950/60 border border-white/10"><strong class="text-sky-300 block mb-1">2. Tách bạch cảm biến chưa lắp</strong>Mô hình thực tế chưa lắp DS18B20 (D5) và phao mức nước (D6), nên phần mềm vô hiệu hóa đọc D6 để tránh khóa nhầm bơm.</div>
+            <div class="p-3.5 rounded-2xl bg-slate-950/60 border border-white/10"><strong class="text-amber-300 block mb-1">3. Chỉnh hướng vòi phun xoay vòng</strong>Hiệu chuẩn mốc ẩm theo đất thực tế, chỉnh đầu phun xoay vòng hướng vào 3 mảnh luống để tránh phun nước sang khu mạch điện.</div>
+            <div class="p-3.5 rounded-2xl bg-slate-950/60 border border-white/10"><strong class="text-violet-300 block mb-1">4. Trung thực khoa học & Tái chế</strong>Mô tả đúng là vườn tưới tự động kết hợp hồ trang trí; bo nhẵn cạnh cắt nhựa và thu hồi phân loại nhựa/pin sau trưng bày.</div>
           </div>
         </div>
       </div>
@@ -510,10 +516,10 @@
     <footer class="mt-8 border-t border-sky-400/20 bg-slate-950/75 backdrop-blur-md">
       <div class="max-w-7xl mx-auto px-4 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
         <div>
-          <div class="font-display font-bold text-white">Dự án STEM Hóa Học: Hệ sinh thái Aquaponics Tái chế Nhựa</div>
+          <div class="font-display font-bold text-white">Dự án STEM Hóa Học: Mô hình Vườn Tưới Sinh Thái Tự Động Tái Chế</div>
           <div class="text-xs text-slate-400 mt-0.5">Trường THPT Nam Hà • Nhóm 4 – Lớp 12A01 • Năm học 2026 – 2027</div>
         </div>
-        <div class="text-xs text-sky-300 font-medium">ESP8266 · 2 Bơm Độc Lập · DS18B20 Đất · LED Grow Light · 3D 360°</div>
+        <div class="text-xs text-sky-300 font-medium">Hóa học Polime Tái Chế · ESP8266 · 2 Bơm Độc Lập · Cảm biến Ẩm A0 · 3D 360°</div>
       </div>
     </footer>
   </div>
@@ -541,7 +547,7 @@
       document.querySelectorAll('.mobile-nav-link').forEach(a => a.addEventListener('click', () => mm.classList.add('hidden')));
     }
 
-    // 2. SPIRAL GALAXY BACKGROUND
+    // 2. SPIRAL GALAXY BACKGROUND (UNCHANGED)
     function initGalaxyBackground() {
       const canvas = document.getElementById('galaxy-bg');
       const ctx = canvas && canvas.getContext('2d');
@@ -592,15 +598,14 @@
       })();
     }
 
-    // 3. THREE.JS 360° AQUAPONICS MODEL
+    // 3. THREE.JS 360° MODEL — EXACT REPLICA OF PHOTO & PDF REPORT
     const PART_INFO = {
-      overview: { tag: 'Tổng thể Aquaponics', title: 'Hệ sinh thái Hồ cá – Thác tạo oxy – Luống rau lọc hồi lưu', desc: 'Khay đế chung hứng nước hồi lưu chia 2 khu vực: nửa trái là hồ cá sinh thái cùng thác nước 4 tầng tái chế tạo oxy hòa tan; nửa phải là luống rau xanh quây hàng rào nĩa nhựa, tưới nhỏ giọt bằng nước hồ cá và lọc sạch qua tầng rễ quay lại hồ.', cam: { theta: 0.45, phi: 1.06, radius: 12.2, target: [0, 1.35, 0] }, lid: null },
-      fishpond: { tag: 'Nửa trái • Bơm 2 (D2)', title: 'Hồ cá sinh thái & Thác tạo oxy 4 tầng nắp nhựa', desc: 'Cá cảnh nhỏ sống trong bể trong suốt tạo nguồn dinh dưỡng hữu cơ tự nhiên. Bơm 2 đẩy nước lên ống trụ đứng đổ tràn qua 4 bậc nắp/chén nhựa xếp so le, bổ sung oxy hòa tan (O2) cho cá.', cam: { theta: -0.42, phi: 1.02, radius: 7.4, target: [-2.1, 1.65, 0.2] }, lid: false },
-      veggies: { tag: 'Nửa phải • Lọc hồi lưu', title: 'Luống rau xanh, Hàng rào nĩa nhựa & Rễ lọc nước', desc: 'Rau xà lách và cây xanh trồng trong đất thoáng, bao quanh bởi hàng rào chế tạo từ các chiếc nĩa nhựa tái chế. Nước tưới thấm qua rễ cây được hấp thu dinh dưỡng và lọc sạch chảy ngược về hồ cá theo khay đáy.', cam: { theta: 0.35, phi: 1.06, radius: 7.2, target: [2.1, 1.15, 0.35] }, lid: false },
-      drip: { tag: '2 Máy bơm chìm độc lập', title: 'Bơm 1 (Tưới nhỏ giọt - D1) & Bơm 2 (Thác nước - D2)', desc: 'Giữ nguyên cấu trúc 2 máy bơm chìm trong hồ: Bơm 1 đưa nước giàu dinh dưỡng qua ống chia 2 nhánh tưới nhỏ giọt vào gốc rau; Bơm 2 chuyên trách đẩy nước lên cột thác 4 tầng.', cam: { theta: 0.1, phi: 0.92, radius: 6.4, target: [-0.2, 1.1, 0.6] }, lid: false },
-      sensors: { tag: 'Cảm biến cắm đất', title: 'Cảm biến độ ẩm đất (A0) & 1 Cảm biến nhiệt đất DS18B20 (D5)', desc: 'Chỉ sử dụng 1 đầu dò DS18B20 chống nước cắm trực tiếp vào đất trồng rau (không cắm vào hồ cá) cùng cảm biến độ ẩm 2 que để kiểm soát tưới chống úng, chống sốc nhiệt rễ và điều tiết chế độ sinh thái.', cam: { theta: 0.62, phi: 0.96, radius: 5.5, target: [1.55, 1.25, 1.15] }, lid: false },
-      led: { tag: 'Chiếu sáng • D7 PWM', title: 'Đèn LED Grow Light & Trang trí hồ cá (PWM)', desc: 'Thanh đèn LED đặt trên khung vòm phía trên mô hình, nối chân D7 qua điện trở hạn dòng. Hỗ trợ điều chỉnh độ sáng mượt 0–100% hoặc tự động bật theo khung giờ 06:00–20:00.', cam: { theta: 0.2, phi: 1.12, radius: 8.6, target: [0, 2.75, 0] }, lid: false },
-      blackbox: { tag: 'An toàn điện • Bảo vệ mạch', title: 'Hộp đen chống nước (ESP8266, Relay 5V, MOSFET XY-MOS)', desc: 'Toàn bộ bo mạch điều khiển được đóng kín trong hộp đen chống nước đặt tách biệt bên ngoài khay ẩm; hộp pin 3×AA (4,5V) đặt gọn ngay cạnh để dễ tháo lắp sau buổi thuyết trình.', cam: { theta: 0.95, phi: 0.85, radius: 5.6, target: [4.6, 0.95, -1.35] }, lid: true }
+      overview: { tag: 'Tổng thể mô hình', title: 'Khay nhựa chia 2 khu: Hồ trang trí (Trái) & Vườn tưới tự động (Phải)', desc: 'Khay nhựa trong suốt kích thước lớn chia 2 ngăn rõ rệt: bên trái là hồ nước xanh trang trí với thác chai nhựa đổ bậc thang; bên phải là khu vườn đất trồng chia 3 mảnh bằng dải sỏi trắng, bao quanh bởi hàng rào tái chế nâu và hoa thủ công sặc sỡ.', cam: { theta: 0.35, phi: 0.98, radius: 11.4, target: [0, 1.55, 0] } },
+      tower: { tag: 'Cụm nước trang trí • Bơm 2 (D2)', title: 'Trụ chai nhựa xanh lá, Hoa phượng đỏ & Thác 4 nắp chai bậc thang', desc: 'Chai nhựa xanh lá dựng đứng ở trung tâm phía sau, thân gắn hoa giấy tím, vàng, cam và cổ chai cắm cụm hoa phượng đỏ rực. Bơm 2 đưa nước qua ống mềm chấm màu vào thân chai, chảy tràn qua 2 nắp chai xanh lá và 2 nắp chai đen xếp bậc thang xuống hồ.', cam: { theta: -0.25, phi: 0.98, radius: 6.8, target: [-0.45, 2.75, -0.5] } },
+      pond: { tag: 'Khu hồ nước • Bên trái', title: 'Hồ nước xanh trang trí, Cá giả & Sỏi ghi tên thành viên', desc: 'Bể nhựa trong lót nền xanh dương tạo cảm giác mặt nước mát mẻ, trang trí cây thủy sinh nhựa, cá giả minh họa chủ đề sinh thái và các viên sỏi trắng cố định ghi tên thành viên nhóm.', cam: { theta: -0.45, phi: 0.92, radius: 6.4, target: [-2.1, 0.95, 0.35] } },
+      sprinkler: { tag: 'Kênh tưới vườn • Bơm 1 (D1)', title: 'Ống mềm trong suốt & Vòi phun xoay vòng đỏ – vàng', desc: 'Bơm 1 (điều khiển qua Relay D1) hút nước từ hồ dẫn qua ống nhựa mềm trong suốt vắt qua vách ngăn tới vòi phun xoay vòng thân đỏ – đầu vàng gác trên thanh đỡ, phun tia nước xoay tỏa đều lên luống rau (không dùng đầu nhỏ giọt).', cam: { theta: 0.15, phi: 0.88, radius: 5.8, target: [0.15, 1.45, 0.65] } },
+      garden: { tag: 'Khu vườn • Bên phải', title: '3 mảnh đất ngăn sỏi trắng, Đậu đen – Đậu xanh, Hàng rào & Hoa thủ công', desc: 'Luống đất chia 3 mảnh bằng các dải sỏi trắng, trồng một hàng đậu đen, một hàng đậu xanh, cây hoa tím-cam và cây lá xanh tạo tầng cao. Bao quanh vườn là hàng rào tái chế sơn nâu, sỏi trắng viền khay và hoa thủ công hồng, cam.', cam: { theta: 0.42, phi: 0.96, radius: 6.8, target: [2.05, 1.15, 0.3] } },
+      sensor: { tag: 'Cảm biến duy nhất • Ngõ A0', title: 'Cảm biến độ ẩm đất 2 que cắm trực tiếp vào luống trồng (A0)', desc: 'Cảm biến độ ẩm đất cắm tại vùng đất trồng nối ngõ analog A0 của ESP8266. Dữ liệu đọc trung bình 10 lần và quy đổi phần trăm theo hai mốc KHÔ – ƯỚT đã hiệu chuẩn để quyết định đóng/ngắt Bơm 1.', cam: { theta: 0.18, phi: 0.85, radius: 4.8, target: [0.65, 1.35, -0.75] } }
     };
 
     function init3DScene() {
@@ -616,290 +621,340 @@
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(42, container.clientWidth / container.clientHeight, 0.1, 100);
 
-      scene.add(new THREE.AmbientLight(0xdbeafe, 0.65));
-      scene.add(new THREE.HemisphereLight(0x93c5fd, 0x0f172a, 0.55));
-      const dir = new THREE.DirectionalLight(0xffffff, 1.0);
-      dir.position.set(7, 13, 8); dir.castShadow = true; scene.add(dir);
+      scene.add(new THREE.AmbientLight(0xe0f2fe, 0.72));
+      scene.add(new THREE.HemisphereLight(0xbae6fd, 0x1e293b, 0.6));
+      const dir = new THREE.DirectionalLight(0xffffff, 1.05);
+      dir.position.set(6, 13, 8); dir.castShadow = true; scene.add(dir);
 
       const root = new THREE.Group();
       scene.add(root);
 
-      const clearMat = new THREE.MeshPhysicalMaterial({ color: 0xe0f2fe, transparent: true, opacity: 0.32, roughness: 0.12, side: THREE.DoubleSide });
-      const whitePlasticMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.35, metalness: 0.05 });
-      const waterMat = new THREE.MeshPhysicalMaterial({ color: 0x0ea5e9, transparent: true, opacity: 0.55, roughness: 0.08 });
-      const soilMat = new THREE.MeshStandardMaterial({ color: 0x452c1b, roughness: 0.95 });
+      // Materials matching photo
+      const clearTrayMat = new THREE.MeshPhysicalMaterial({ color: 0xe2e8f0, transparent: true, opacity: 0.38, roughness: 0.15, side: THREE.DoubleSide });
+      const bluePoolMat = new THREE.MeshStandardMaterial({ color: 0x0284c7, roughness: 0.25 });
+      const waterSurfaceMat = new THREE.MeshPhysicalMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.52, roughness: 0.08 });
+      const soilMat = new THREE.MeshStandardMaterial({ color: 0x3d2817, roughness: 0.96 });
+      const greenBottleMat = new THREE.MeshPhysicalMaterial({ color: 0x15803d, transparent: true, opacity: 0.86, roughness: 0.18 });
+      const greenCapMat = new THREE.MeshStandardMaterial({ color: 0x166534, roughness: 0.35 });
+      const blackCapMat = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.35 });
+      const brownFenceMat = new THREE.MeshStandardMaterial({ color: 0x5c3a21, roughness: 0.75 });
+      const whiteStoneMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.55 });
 
-      // 1. OUTER RECIRCULATION BASE TRAY (Light grey/white tray from image)
-      const outerTray = new THREE.Mesh(new THREE.BoxGeometry(9.2, 0.38, 5.2), new THREE.MeshStandardMaterial({ color: 0xcbd5e1, roughness: 0.45 }));
-      outerTray.position.set(0, 0.19, 0); outerTray.receiveShadow = true; root.add(outerTray);
+      // 1. LARGE CLEAR PLASTIC TRAY + DIVIDER WALL (Exact shape from photo)
+      const trayW = 8.8, trayH = 1.18, trayD = 5.4;
+      const trayBottom = new THREE.Mesh(new THREE.BoxGeometry(trayW, 0.1, trayD), clearTrayMat);
+      trayBottom.position.set(0, 0.05, 0); root.add(trayBottom);
 
-      const innerChannel = new THREE.Mesh(new THREE.BoxGeometry(8.7, 0.12, 4.7), waterMat);
-      innerChannel.position.set(0, 0.36, 0); root.add(innerChannel);
+      const wallF = new THREE.Mesh(new THREE.BoxGeometry(trayW, trayH, 0.08), clearTrayMat); wallF.position.set(0, trayH / 2, trayD / 2);
+      const wallB = wallF.clone(); wallB.position.z = -trayD / 2;
+      const wallL = new THREE.Mesh(new THREE.BoxGeometry(0.08, trayH, trayD), clearTrayMat); wallL.position.set(-trayW / 2, trayH / 2, 0);
+      const wallR = wallL.clone(); wallR.position.x = trayW / 2;
+      // Middle partition separating Left Pond and Right Garden
+      const divider = new THREE.Mesh(new THREE.BoxGeometry(0.1, trayH + 0.06, trayD - 0.1), clearTrayMat);
+      divider.position.set(-0.15, trayH / 2 + 0.03, 0);
+      // Rolled top rim of plastic container
+      const rimF = new THREE.Mesh(new THREE.BoxGeometry(trayW + 0.24, 0.08, 0.22), clearTrayMat); rimF.position.set(0, trayH, trayD / 2 + 0.06);
+      const rimB = rimF.clone(); rimB.position.z = -trayD / 2 - 0.06;
+      const rimL = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.08, trayD + 0.24), clearTrayMat); rimL.position.set(-trayW / 2 - 0.06, trayH, 0);
+      const rimR = rimL.clone(); rimR.position.x = trayW / 2 + 0.06;
+      root.add(wallF, wallB, wallL, wallR, divider, rimF, rimB, rimL, rimR);
 
-      // 2. LEFT HALF: FISH POND (x: -4.2 to -0.1)
-      const tankW = 4.1, tankH = 1.45, tankD = 4.4;
-      const tankWater = new THREE.Mesh(new THREE.BoxGeometry(tankW - 0.12, 1.15, tankD - 0.12), waterMat);
-      tankWater.position.set(-2.15, 0.98, 0); root.add(tankWater);
+      // 2. LEFT HALF: BLUE DECORATIVE POND + NAME PEBBLES + FAKE FISH + AQUATIC PLANTS
+      const pondLiner = new THREE.Mesh(new THREE.BoxGeometry(4.1, 0.82, 5.15), bluePoolMat);
+      pondLiner.position.set(-2.25, 0.46, 0); root.add(pondLiner);
+      const pondWater = new THREE.Mesh(new THREE.BoxGeometry(4.06, 0.14, 5.1), waterSurfaceMat);
+      pondWater.position.set(-2.25, 0.9, 0); root.add(pondWater);
 
-      // Clear tank glass walls
-      const twF = new THREE.Mesh(new THREE.BoxGeometry(tankW, tankH, 0.07), clearMat); twF.position.set(-2.15, 1.1, tankD / 2);
-      const twB = twF.clone(); twB.position.z = -tankD / 2;
-      const twL = new THREE.Mesh(new THREE.BoxGeometry(0.07, tankH, tankD), clearMat); twL.position.set(-2.15 - tankW / 2, 1.1, 0);
-      const twR = twL.clone(); twR.position.x = -2.15 + tankW / 2;
-      root.add(twF, twB, twL, twR);
-
-      // Animated 3D Fish swimming inside left tank
-      const fishList = [];
-      const fishColors = [0xfb923c, 0xf43f5e, 0x38bdf8, 0xfacc15, 0x34d399, 0xc084fc];
-      for (let i = 0; i < 6; i++) {
-        const fg = new THREE.Group();
-        const body = new THREE.Mesh(new THREE.SphereGeometry(0.14, 10, 8), new THREE.MeshStandardMaterial({ color: fishColors[i], roughness: 0.3 }));
-        body.scale.set(1.5, 0.65, 0.5);
-        const tail = new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.18, 4), new THREE.MeshStandardMaterial({ color: fishColors[i] }));
-        tail.rotation.z = -Math.PI / 2; tail.position.x = -0.22;
-        fg.add(body, tail);
-        root.add(fg);
-        fishList.push({ mesh: fg, cx: -2.2 + (i % 3 - 1) * 0.65, cy: 0.68 + (i % 3) * 0.24, cz: (i % 2 === 0 ? 0.55 : -0.55), rx: 0.55 + (i % 2) * 0.35, rz: 0.45 + (i % 3) * 0.2, spd: 0.7 + i * 0.14, phase: i * 1.1 });
-      }
-
-      // Aquatic plants & pebbles inside fish tank
-      for (let i = 0; i < 14; i++) {
-        const st = new THREE.Mesh(new THREE.DodecahedronGeometry(0.14 + (i % 3) * 0.04, 0), new THREE.MeshStandardMaterial({ color: i % 2 ? 0x64748b : 0x94a3b8, roughness: 0.85 }));
-        st.scale.set(1.2, 0.6, 1); st.position.set(-3.7 + (i % 5) * 0.65, 0.48, -1.5 + Math.floor(i / 5) * 1.3);
-        root.add(st);
-      }
-
-      // 3. 4-TIER RECYCLED CUP WATERFALL (Left-back of fish pond)
-      const riserCol = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.36, 3.2, 24), clearMat);
-      riserCol.position.set(-0.95, 2.0, -0.75); root.add(riserCol);
-
-      const cupCoords = [
-        [-1.05, 3.45, -0.75],
-        [-1.62, 2.82, -0.45],
-        [-2.18, 2.22, -0.15],
-        [-2.74, 1.65,  0.15]
-      ];
-      cupCoords.forEach(([x, y, z]) => {
-        const cup = new THREE.Group();
-        const wall = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.38, 0.32, 22), whitePlasticMat);
-        const wat = new THREE.Mesh(new THREE.CylinderGeometry(0.37, 0.35, 0.22, 20), waterMat);
-        wat.position.y = 0.06;
-        cup.add(wall, wat);
-        cup.position.set(x, y, z);
-        root.add(cup);
+      // White pebbles with red/blue member name dots & fake decorative fish on pond floor
+      const pebbleCoords = [[-2.6, 1.35], [-2.1, 1.55], [-1.5, 1.25], [-1.1, 0.85], [-2.9, 0.45], [-1.3, -0.35], [-2.4, -0.95], [-1.6, -1.45]];
+      pebbleCoords.forEach(([px, pz], idx) => {
+        const pb = new THREE.Mesh(new THREE.SphereGeometry(0.22, 10, 8), whiteStoneMat);
+        pb.scale.set(1.25, 0.45, 0.95);
+        pb.position.set(px, 0.88, pz);
+        pb.rotation.y = idx * 0.7;
+        root.add(pb);
       });
 
-      // Ripple rings where 4th cup splashes into pond
-      const ripple = new THREE.Mesh(new THREE.RingGeometry(0.18, 0.25, 24), new THREE.MeshBasicMaterial({ color: 0xbae6fd, transparent: true, opacity: 0.65, side: THREE.DoubleSide }));
-      ripple.rotation.x = -Math.PI / 2; ripple.position.set(-3.12, 1.56, 0.42); root.add(ripple);
+      // Decorative fake fish (static painted figurines on pond bed per PDF)
+      [[ -2.2, 0.92, 1.05, 0xf97316 ], [ -1.45, 0.92, 0.15, 0xef4444 ], [ -2.75, 0.92, -0.45, 0xfacc15 ]].forEach(([fx, fy, fz, col]) => {
+        const fg = new THREE.Group();
+        const fb = new THREE.Mesh(new THREE.SphereGeometry(0.14, 8, 6), new THREE.MeshStandardMaterial({ color: col }));
+        fb.scale.set(1.6, 0.5, 0.6);
+        const ft = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.16, 4), new THREE.MeshStandardMaterial({ color: col }));
+        ft.rotation.z = -Math.PI / 2; ft.position.x = -0.22;
+        fg.add(fb, ft); fg.position.set(fx, fy, fz); fg.rotation.y = 0.5;
+        root.add(fg);
+      });
 
-      // 4. RIGHT HALF: VEGETABLE BED + PLASTIC FORK FENCE + ROOT FILTRATION (x: 0.1 to 4.2)
-      const soilMesh = new THREE.Mesh(new THREE.BoxGeometry(4.0, 1.15, 4.15), soilMat);
-      soilMesh.position.set(2.15, 1.05, 0); soilMesh.receiveShadow = true; root.add(soilMesh);
-
-      // Procedural Plastic Fork Fence surrounding vegetable bed (matching image!)
-      const forkGroup = new THREE.Group();
-      function makeFork(x, z, rotY) {
-        const f = new THREE.Group();
-        const handle = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.72, 0.03), whitePlasticMat);
-        handle.position.y = 0.36;
-        const neck = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.1, 0.03), whitePlasticMat);
-        neck.position.y = 0.75;
-        f.add(handle, neck);
-        for (let t = -1.5; t <= 1.5; t += 1) {
-          const tine = new THREE.Mesh(new THREE.BoxGeometry(0.025, 0.42, 0.025), whitePlasticMat);
-          tine.position.set(t * 0.05, 1.0, 0);
-          f.add(tine);
-        }
-        f.position.set(x, 0.46, z); f.rotation.y = rotY;
-        forkGroup.add(f);
-      }
-      for (let i = 0; i <= 16; i++) {
-        const x = 0.18 + (i / 16) * 3.94;
-        makeFork(x, 2.12, 0);
-        makeFork(x, -2.12, Math.PI);
-      }
-      for (let i = 1; i < 16; i++) {
-        const z = -2.08 + (i / 16) * 4.16;
-        makeFork(4.18, z, Math.PI / 2);
-      }
-      root.add(forkGroup);
-
-      // Lush 3D Lettuce / Green Veggies + Flowers
-      function addLettuce(x, z, sc) {
+      // Green plastic aquatic plant tufts in pond
+      function addPondGrass(x, z) {
         const g = new THREE.Group();
-        const m1 = new THREE.MeshStandardMaterial({ color: 0x4ade80, roughness: 0.65 });
-        const m2 = new THREE.MeshStandardMaterial({ color: 0x16a34a, roughness: 0.7 });
-        for (let r = 0; r < 2; r++) {
-          const cnt = r === 0 ? 5 : 7;
-          for (let i = 0; i < cnt; i++) {
-            const a = (i / cnt) * 6.283 + r * 0.5;
-            const lf = new THREE.Mesh(new THREE.SphereGeometry(0.32, 8, 6), r ? m2 : m1);
-            lf.scale.set(0.9, 0.25, 1.35);
-            lf.position.set(Math.cos(a) * (0.15 + r * 0.18), 0.16 + (1 - r) * 0.12, Math.sin(a) * (0.15 + r * 0.18));
-            lf.rotation.y = -a + 1.57; lf.rotation.x = 0.4 + r * 0.3;
-            g.add(lf);
-          }
+        const m = new THREE.MeshStandardMaterial({ color: 0x16a34a, roughness: 0.5, side: THREE.DoubleSide });
+        for (let i = 0; i < 7; i++) {
+          const blade = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.75, 0.02), m);
+          const a = (i / 7) * 6.283;
+          blade.position.set(Math.cos(a) * 0.12, 0.35, Math.sin(a) * 0.12);
+          blade.rotation.z = Math.cos(a) * 0.35; blade.rotation.x = Math.sin(a) * 0.35;
+          g.add(blade);
         }
-        g.position.set(x, 1.62, z); g.scale.setScalar(sc); root.add(g);
+        g.position.set(x, 0.88, z); root.add(g);
       }
-      addLettuce(1.15, 0.65, 1.15); addLettuce(2.35, 0.85, 1.05); addLettuce(3.45, 0.55, 1.1);
-      addLettuce(1.45, -0.85, 1.0); addLettuce(2.95, -0.85, 1.2);
+      addPondGrass(-3.45, 1.15); addPondGrass(-2.85, 1.65); addPondGrass(-3.25, -1.25);
 
-      // 5. TWO SUBMERGED PUMPS & PIPING
+      // 3. CENTER-BACK TOWER: GREEN PLASTIC BOTTLE + RED FLAMBOYANT FLOWERS + 4 STEPPED CAPS
+      const towerGroup = new THREE.Group();
+      towerGroup.position.set(-0.35, 1.15, -1.15);
+      // Green bottle body, shoulder, and neck
+      const bBody = new THREE.Mesh(new THREE.CylinderGeometry(0.68, 0.72, 1.85, 24), greenBottleMat);
+      bBody.position.y = 0.92;
+      const bShoulder = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.68, 0.65, 24), greenBottleMat);
+      bShoulder.position.y = 2.17;
+      const bNeck = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.28, 20), clearTrayMat);
+      bNeck.position.y = 2.62;
+      towerGroup.add(bBody, bShoulder, bNeck);
+
+      // Paper flowers glued onto green bottle (purple, yellow, orange)
+      const bottleFlowers = [
+        [0, 1.75, 0.72, 0xa855f7, 0.26],
+        [-0.58, 1.25, 0.42, 0xfacc15, 0.22],
+        [0.68, 1.85, 0.18, 0xf97316, 0.2],
+        [-0.68, 1.95, 0.12, 0xf97316, 0.2]
+      ];
+      bottleFlowers.forEach(([fx, fy, fz, col, rad]) => {
+        const fl = new THREE.Mesh(new THREE.CylinderGeometry(rad, rad * 0.4, 0.08, 7), new THREE.MeshStandardMaterial({ color: col }));
+        fl.rotation.x = Math.PI / 2; fl.lookAt(fx * 2, fy, fz * 2);
+        fl.position.set(fx, fy, fz);
+        towerGroup.add(fl);
+      });
+
+      // Red Poinciana / Flamboyant flower bouquet emerging from bottle neck
+      const bouquet = new THREE.Group();
+      bouquet.position.y = 2.75;
+      for (let i = 0; i < 14; i++) {
+        const a = (i / 14) * 6.283;
+        const r = (i % 3) * 0.24 + 0.12;
+        const h = 0.35 + (i % 4) * 0.25;
+        const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.02, h, 6), new THREE.MeshStandardMaterial({ color: 0x15803d }));
+        stem.position.set(Math.cos(a) * r * 0.5, h / 2, Math.sin(a) * r * 0.5);
+        stem.rotation.z = -Math.cos(a) * 0.28; stem.rotation.x = Math.sin(a) * 0.28;
+        const petal = new THREE.Mesh(new THREE.DodecahedronGeometry(0.16, 0), new THREE.MeshStandardMaterial({ color: i % 3 === 0 ? 0xf43f5e : 0xef4444 }));
+        petal.scale.set(1.2, 0.5, 1.2);
+        petal.position.set(Math.cos(a) * r, h, Math.sin(a) * r);
+        bouquet.add(stem, petal);
+      }
+      towerGroup.add(bouquet);
+
+      // Blue spout tube sticking out of green bottle into 4 stepped caps (2 green, 2 black)
+      const spout = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.45, 12), new THREE.MeshStandardMaterial({ color: 0x38bdf8 }));
+      spout.rotation.z = -Math.PI / 2.3; spout.position.set(0.65, 1.25, 0.38);
+      towerGroup.add(spout);
+
+      const capSteps = [
+        [0.85, 0.92, 0.65, greenCapMat],
+        [0.42, 0.56, 1.05, greenCapMat],
+        [-0.08, 0.22, 1.42, blackCapMat],
+        [-0.55, -0.1, 1.75, blackCapMat]
+      ];
+      capSteps.forEach(([cx, cy, cz, mat]) => {
+        const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.26, 0.24, 20), mat);
+        cap.position.set(cx, cy, cz);
+        towerGroup.add(cap);
+      });
+
+      // Large pink handmade tissue flower on left side of waterfall
+      const bigPinkFlower = new THREE.Mesh(new THREE.CylinderGeometry(0.48, 0.18, 0.22, 12), new THREE.MeshStandardMaterial({ color: 0xf472b6, roughness: 0.6 }));
+      bigPinkFlower.rotation.x = Math.PI / 2.4; bigPinkFlower.position.set(-0.72, 0.85, 0.68);
+      towerGroup.add(bigPinkFlower);
+      root.add(towerGroup);
+
+      // 4. RIGHT HALF: SOIL BED DIVIDED INTO 3 PLOTS BY WHITE PEBBLES + WOODEN-BROWN RECYCLED FENCE
+      const soilMesh = new THREE.Mesh(new THREE.BoxGeometry(4.15, 0.95, 5.1), soilMat);
+      soilMesh.position.set(2.12, 0.52, 0); soilMesh.receiveShadow = true; root.add(soilMesh);
+
+      // White pebble dividers splitting garden into 3 plots (matching PDF Section 02)
+      for (let row = -1; row <= 1; row += 2) {
+        for (let i = 0; i < 11; i++) {
+          const st = new THREE.Mesh(new THREE.DodecahedronGeometry(0.11, 0), whiteStoneMat);
+          st.scale.set(1.2, 0.55, 1);
+          st.position.set(0.35 + i * 0.34, 1.02, row * 0.72);
+          root.add(st);
+        }
+      }
+
+      // Brown painted recycled plastic fence around garden (vertical posts + horizontal rails)
+      const fenceGroup = new THREE.Group();
+      function addFencePost(x, z) {
+        const post = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.92, 0.08), brownFenceMat);
+        post.position.set(x, 1.38, z);
+        const tip = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.18, 4), brownFenceMat);
+        tip.rotation.y = Math.PI / 4; tip.position.set(x, 1.92, z);
+        fenceGroup.add(post, tip);
+      }
+      // Back fence (z = -2.35)
+      [-2.35, 2.35].forEach(fz => {
+        for (let x = 0.25; x <= 3.95; x += 0.9) addFencePost(x, fz);
+        const r1 = new THREE.Mesh(new THREE.BoxGeometry(3.85, 0.09, 0.05), brownFenceMat); r1.position.set(2.1, 1.25, fz);
+        const r2 = r1.clone(); r2.position.y = 1.62;
+        fenceGroup.add(r1, r2);
+      });
+      // Right side fence (x = 4.02)
+      for (let z = -2.25; z <= 2.25; z += 1.1) addFencePost(4.02, z);
+      const sr1 = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.09, 4.6), brownFenceMat); sr1.position.set(4.02, 1.25, 0);
+      const sr2 = sr1.clone(); sr2.position.y = 1.62;
+      fenceGroup.add(sr1, sr2);
+      root.add(fenceGroup);
+
+      // Outer white pebbles & handmade pink/orange flowers along tray rim (matching photo foreground!)
+      for (let i = 0; i < 18; i++) {
+        const st = new THREE.Mesh(new THREE.DodecahedronGeometry(0.18, 0), whiteStoneMat);
+        st.scale.set(1.3, 0.65, 1.0);
+        st.position.set(0.3 + i * 0.22, 1.08, 2.52);
+        root.add(st);
+      }
+      [[-0.25, 1.15, 2.68, 0xf43f5e, 0.46], [2.45, 1.08, 2.68, 0xf472b6, 0.42], [4.38, 1.12, 1.45, 0xf97316, 0.28]].forEach(([fx, fy, fz, col, rad]) => {
+        const fl = new THREE.Mesh(new THREE.CylinderGeometry(rad, rad * 0.35, 0.14, 8), new THREE.MeshStandardMaterial({ color: col }));
+        fl.rotation.x = Math.PI / 2.3; fl.position.set(fx, fy, fz);
+        root.add(fl);
+      });
+
+      // Plants in the 3 plots: Black beans, Green beans, Purple/Orange flowers, Tall green plant in corner
+      function addPlant(x, z, h, col, leafCount) {
+        const g = new THREE.Group();
+        const mat = new THREE.MeshStandardMaterial({ color: col, roughness: 0.65 });
+        const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.04, h, 8), new THREE.MeshStandardMaterial({ color: 0x15803d }));
+        stem.position.y = h / 2; g.add(stem);
+        for (let i = 0; i < leafCount; i++) {
+          const a = (i / leafCount) * 6.283 + i * 0.4;
+          const lf = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 6), mat);
+          lf.scale.set(0.8, 0.2, 1.5);
+          lf.position.set(Math.cos(a) * 0.22, h * (0.45 + (i % 3) * 0.22), Math.sin(a) * 0.22);
+          lf.rotation.y = -a + 1.57; lf.rotation.x = 0.35;
+          g.add(lf);
+        }
+        g.position.set(x, 0.98, z); root.add(g);
+      }
+      // Plot 1 (Front): Flower cluster + Tall corner green plant
+      addPlant(1.15, 1.45, 0.55, 0xd946ef, 6);
+      addPlant(1.85, 1.55, 0.42, 0xf97316, 5);
+      addPlant(3.25, 1.42, 1.25, 0x22c55e, 9); // Tall green plant at front-right corner
+      // Plot 2 (Middle): Lush green leafy plant in center + green beans
+      addPlant(1.65, 0.05, 0.72, 0x16a34a, 8);
+      addPlant(2.85, -0.05, 0.65, 0x4ade80, 7);
+      // Plot 3 (Back): Black beans row
+      addPlant(1.25, -1.45, 0.58, 0x15803d, 6);
+      addPlant(2.45, -1.45, 0.62, 0x22c55e, 6);
+      addPlant(3.45, -1.45, 0.55, 0x16a34a, 6);
+
+      // 5. TWO SUBMERGED PUMPS + COLORFUL DECORATED TUBE (PUMP 2) + CLEAR TUBE & RED/YELLOW ROTARY SPRINKLER (PUMP 1)
       const pumpMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.4 });
-      const p1Mesh = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.34, 0.34), pumpMat); p1Mesh.position.set(-0.55, 0.62, 0.95);
-      const p2Mesh = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.34, 0.34), pumpMat); p2Mesh.position.set(-0.62, 0.62, -0.45);
+      const p1Mesh = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.32, 0.34), pumpMat); p1Mesh.position.set(-2.95, 0.68, 1.35);
+      const p2Mesh = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.32, 0.34), pumpMat); p2Mesh.position.set(-2.45, 0.68, -0.75);
       root.add(p1Mesh, p2Mesh);
 
-      const tubeMat = new THREE.MeshPhysicalMaterial({ color: 0xe0f2fe, transparent: true, opacity: 0.6, roughness: 0.15 });
-      // Tube 2: Pump 2 -> Top of 4-tier waterfall
-      const t2Curve = new THREE.CatmullRomCurve3([new THREE.Vector3(-0.62, 0.8, -0.45), new THREE.Vector3(-0.75, 2.2, -0.75), new THREE.Vector3(-0.85, 3.8, -0.75), new THREE.Vector3(-1.05, 3.65, -0.75)]);
-      root.add(new THREE.Mesh(new THREE.TubeGeometry(t2Curve, 26, 0.055, 8, false), tubeMat));
+      // Tube 2: Polka-dot white decorative tube from Pump 2 -> Green Bottle Tower
+      const t2Curve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(-2.45, 0.85, -0.75),
+        new THREE.Vector3(-2.35, 2.25, -1.05),
+        new THREE.Vector3(-1.75, 3.15, -1.15),
+        new THREE.Vector3(-1.02, 3.25, -1.15)
+      ]);
+      const tube2 = new THREE.Mesh(new THREE.TubeGeometry(t2Curve, 26, 0.065, 10, false), new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.35 }));
+      root.add(tube2);
 
-      // Tube 1: Pump 1 -> Split drip irrigation over lettuce bed (2 branches!)
-      const t1BranchA = new THREE.CatmullRomCurve3([new THREE.Vector3(-0.55, 0.8, 0.95), new THREE.Vector3(-0.2, 2.05, 0.7), new THREE.Vector3(1.2, 2.05, 0.7), new THREE.Vector3(3.4, 2.05, 0.6)]);
-      const t1BranchB = new THREE.CatmullRomCurve3([new THREE.Vector3(0.4, 2.05, 0.7), new THREE.Vector3(1.4, 2.05, -0.8), new THREE.Vector3(3.0, 2.05, -0.8)]);
-      root.add(new THREE.Mesh(new THREE.TubeGeometry(t1BranchA, 24, 0.048, 8, false), tubeMat));
-      root.add(new THREE.Mesh(new THREE.TubeGeometry(t1BranchB, 18, 0.045, 8, false), tubeMat));
+      // Tube 1: Clear soft tube from Pump 1 arching over divider -> Red/Yellow Rotary Sprinkler Head!
+      const t1Curve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(-2.95, 0.85, 1.35),
+        new THREE.Vector3(-2.55, 1.85, 1.25),
+        new THREE.Vector3(-1.15, 2.15, 0.95),
+        new THREE.Vector3(0.35, 1.72, 0.68)
+      ]);
+      const tube1 = new THREE.Mesh(new THREE.TubeGeometry(t1Curve, 26, 0.06, 10, false), new THREE.MeshPhysicalMaterial({ color: 0xe0f2fe, transparent: true, opacity: 0.62, roughness: 0.15 }));
+      root.add(tube1);
 
-      // 6. SOIL MOISTURE SENSOR (A0) + 1 DS18B20 SOIL TEMP PROBE (D5)
-      const moistHead = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.32, 0.08), new THREE.MeshStandardMaterial({ color: 0x1d4ed8 }));
-      moistHead.position.set(1.25, 1.92, 1.45);
+      // Support stick + Red & Yellow Rotary Sprinkler Nozzle (Exact match to center of photo!)
+      const stick = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.15, 8), new THREE.MeshStandardMaterial({ color: 0xd6b88d }));
+      stick.position.set(0.28, 1.25, 0.82); stick.rotation.z = 0.25;
+      const nozzleGroup = new THREE.Group();
+      nozzleGroup.position.set(0.45, 1.68, 0.66);
+      nozzleGroup.rotation.y = -0.35; nozzleGroup.rotation.z = -0.18;
+      const redCollar = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 0.24, 14), new THREE.MeshStandardMaterial({ color: 0xdc2626 }));
+      redCollar.rotation.z = Math.PI / 2;
+      const blackJoint = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.22, 0.18), blackCapMat);
+      blackJoint.position.y = 0.12;
+      const yellowBody = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.55, 14), new THREE.MeshStandardMaterial({ color: 0xfacc15 }));
+      yellowBody.rotation.z = Math.PI / 2; yellowBody.position.x = 0.36;
+      const spinnerRotor = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.04, 0.07), new THREE.MeshStandardMaterial({ color: 0xfef08a }));
+      spinnerRotor.position.x = 0.52;
+      nozzleGroup.add(redCollar, blackJoint, yellowBody, spinnerRotor);
+      root.add(stick, nozzleGroup);
+
+      // 6. ONLY SOIL MOISTURE SENSOR (A0) PLUGGED IN GARDEN BACK-LEFT (Matching photo!)
+      const moistHead = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.28, 0.07), blackCapMat);
+      moistHead.position.set(0.65, 1.52, -1.05);
+      const moistProng1 = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.45, 0.02), new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.8 }));
+      moistProng1.position.set(0.59, 1.2, -1.05);
+      const moistProng2 = moistProng1.clone(); moistProng2.position.x = 0.71;
       const moistLedMat = new THREE.MeshBasicMaterial({ color: 0x34d399 });
-      const moistLed = new THREE.Mesh(new THREE.SphereGeometry(0.04, 8, 8), moistLedMat);
-      moistLed.position.set(1.32, 1.98, 1.5);
-      root.add(moistHead, moistLed);
+      const moistLed = new THREE.Mesh(new THREE.SphereGeometry(0.035, 8, 8), moistLedMat);
+      moistLed.position.set(0.72, 1.58, -1.0);
+      root.add(moistHead, moistProng1, moistProng2, moistLed);
 
-      // DS18B20 Stainless Steel Probe plugged into SOIL!
-      const dsProbe = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.65, 12), new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.9, roughness: 0.2 }));
-      dsProbe.position.set(1.85, 1.72, 1.42);
-      const dsCap = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.14, 12), new THREE.MeshStandardMaterial({ color: 0x0f172a }));
-      dsCap.position.set(1.85, 2.08, 1.42);
-      root.add(dsProbe, dsCap);
-
-      // 7. OVERHEAD LED GROW LIGHT BAR (D7 PWM)
-      const frameMat = new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.6, roughness: 0.35 });
-      const postL = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 3.6, 10), frameMat); postL.position.set(-4.35, 2.0, 0);
-      const postR = postL.clone(); postR.position.x = 4.35;
-      const topBar = new THREE.Mesh(new THREE.BoxGeometry(8.8, 0.12, 0.35), frameMat); topBar.position.set(0, 3.82, 0);
-      const ledStripMat = new THREE.MeshBasicMaterial({ color: 0xfef08a });
-      const ledStrip = new THREE.Mesh(new THREE.BoxGeometry(7.2, 0.05, 0.22), ledStripMat); ledStrip.position.set(0, 3.74, 0);
-      const growLight = new THREE.PointLight(0xfef08a, 1.1, 11); growLight.position.set(0, 3.55, 0);
-      root.add(postL, postR, topBar, ledStrip, growLight);
-
-      // 8. EXTERNAL WATERPROOF BLACK BOX + 3xAA BATTERY PACK
-      const boxGroup = new THREE.Group(); boxGroup.position.set(5.45, 0.05, -0.8);
-      const bxMat = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.45 });
-      const bw = 1.65, bh = 0.72, bd = 1.35;
-      const bFloor = new THREE.Mesh(new THREE.BoxGeometry(bw, 0.06, bd), bxMat); bFloor.position.y = 0.03;
-      const bF = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, 0.06), bxMat); bF.position.set(0, bh / 2, bd / 2);
-      const bB = bF.clone(); bB.position.z = -bd / 2;
-      const bL = new THREE.Mesh(new THREE.BoxGeometry(0.06, bh, bd), bxMat); bL.position.set(-bw / 2, bh / 2, 0);
-      const bR = bL.clone(); bR.position.x = bw / 2;
-      boxGroup.add(bFloor, bF, bB, bL, bR);
-
-      // Internal ESP8266 + Relay + MOSFET
-      const esp = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.06, 0.46), new THREE.MeshStandardMaterial({ color: 0x1e3a8a })); esp.position.set(-0.32, 0.12, -0.2);
-      const rel = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.24, 0.42), new THREE.MeshStandardMaterial({ color: 0x0284c7 })); rel.position.set(0.38, 0.18, -0.18);
-      const mos = new THREE.Mesh(new THREE.BoxGeometry(0.65, 0.1, 0.36), new THREE.MeshStandardMaterial({ color: 0x1d4ed8 })); mos.position.set(0.05, 0.14, 0.32);
-      const boxLight = new THREE.PointLight(0x7dd3fc, 0, 3); boxLight.position.set(0, 0.85, 0);
-      boxGroup.add(esp, rel, mos, boxLight);
-
-      const lidGroup = new THREE.Group();
-      const lid = new THREE.Mesh(new THREE.BoxGeometry(bw + 0.08, 0.09, bd + 0.08), new THREE.MeshStandardMaterial({ color: 0x090d16, roughness: 0.35 }));
-      lidGroup.add(lid); lidGroup.position.set(0, bh + 0.05, 0);
-      boxGroup.add(lidGroup);
-      root.add(boxGroup);
-
-      // External 3xAA Battery Pack
-      const bat = new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.42, 0.88), new THREE.MeshStandardMaterial({ color: 0x1f2937 }));
-      bat.position.set(5.45, 0.25, 0.75); root.add(bat);
-
-      // 9. ANIMATED PARTICLES: WATERFALL + DRIP IRRIGATION + RECIRCULATION RETURN
-      const wfCnt = 160, wfGeo = new THREE.BufferGeometry(), wfPos = new Float32Array(wfCnt * 3);
-      const wfMeta = Array.from({ length: wfCnt }, (_, i) => ({ seg: i % 4, t: Math.random(), jx: (Math.random() - 0.5) * 0.14, jz: (Math.random() - 0.5) * 0.14 }));
+      // 7. ANIMATED WATER PARTICLES: WATERFALL FROM 4 CAPS & ROTARY SPRINKLER SPRAY
+      const wfCnt = 150, wfGeo = new THREE.BufferGeometry(), wfPos = new Float32Array(wfCnt * 3);
+      const wfMeta = Array.from({ length: wfCnt }, (_, i) => ({ seg: i % 5, t: Math.random(), jx: (Math.random() - 0.5) * 0.12, jz: (Math.random() - 0.5) * 0.12 }));
       wfGeo.setAttribute('position', new THREE.BufferAttribute(wfPos, 3));
-      const wfPoints = new THREE.Points(wfGeo, new THREE.PointsMaterial({ color: 0xbae6fd, size: 0.12, transparent: true, opacity: 0.92 }));
+      const wfPoints = new THREE.Points(wfGeo, new THREE.PointsMaterial({ color: 0xbae6fd, size: 0.11, transparent: true, opacity: 0.9 }));
       root.add(wfPoints);
 
-      const dripCnt = 70, dripGeo = new THREE.BufferGeometry(), dripPos = new Float32Array(dripCnt * 3);
-      const dripOrigins = [[1.2, 2.02, 0.7], [2.3, 2.02, 0.65], [3.35, 2.02, 0.6], [1.45, 2.02, -0.8], [2.95, 2.02, -0.8]];
-      const dripMeta = Array.from({ length: dripCnt }, (_, i) => ({ o: dripOrigins[i % dripOrigins.length], t: Math.random() }));
-      dripGeo.setAttribute('position', new THREE.BufferAttribute(dripPos, 3));
-      const dripPoints = new THREE.Points(dripGeo, new THREE.PointsMaterial({ color: 0x34d399, size: 0.095 }));
-      root.add(dripPoints);
+      const ripple = new THREE.Mesh(new THREE.RingGeometry(0.16, 0.24, 24), new THREE.MeshBasicMaterial({ color: 0xe0f2fe, transparent: true, opacity: 0.65, side: THREE.DoubleSide }));
+      ripple.rotation.x = -Math.PI / 2; ripple.position.set(-1.35, 0.98, 0.85); root.add(ripple);
 
-      // Recirculation return particles flowing under vegetable roots back to pond
-      const retCnt = 36, retGeo = new THREE.BufferGeometry(), retPos = new Float32Array(retCnt * 3);
-      const retT = Array.from({ length: retCnt }, (_, i) => i / retCnt);
-      retGeo.setAttribute('position', new THREE.BufferAttribute(retPos, 3));
-      const retPoints = new THREE.Points(retGeo, new THREE.PointsMaterial({ color: 0x7dd3fc, size: 0.09, transparent: true, opacity: 0.85 }));
-      root.add(retPoints);
+      // Rotary sprinkler 360-degree radial spray droplets (NOT drip irrigation)
+      const sprayCnt = 110, sprayGeo = new THREE.BufferGeometry(), sprayPos = new Float32Array(sprayCnt * 3);
+      const sprayMeta = Array.from({ length: sprayCnt }, () => ({ t: Math.random(), ang: Math.random() * 6.283, spd: 0.8 + Math.random() * 0.6 }));
+      sprayGeo.setAttribute('position', new THREE.BufferAttribute(sprayPos, 3));
+      const sprayPoints = new THREE.Points(sprayGeo, new THREE.PointsMaterial({ color: 0x7dd3fc, size: 0.095, transparent: true, opacity: 0.88 }));
+      root.add(sprayPoints);
 
-      // 10. SIMULATION STATE & UI SYNC
+      // 8. SIMULATION STATE (100% MATCHING PDF SECTION 04)
       const sim = {
-        autoMode: false, p1: false, p1DemoUntil: 0, wfMode: 1, wfPower: 75,
-        moisture: 46, soilTemp: 28.5, ledPower: 70, eco: true, night: false, share: true,
-        simWater: false, lidOpen: false, lidProg: 0, cycleT: 0
+        autoMode: false, p1: false, p1DemoUntil: 0, locked: false,
+        wfMode: 1, wfPower: 75, moisture: 46, dryRaw: 980, wetRaw: 450,
+        ledMode: 1, ledPower: 70, night: false, share: true, cycleT: 0
       };
-      const chartHist = [];
+      const logs = ['Khởi động hệ thống Vườn tưới sinh thái ESP8266'];
+
+      function pushLog(msg) {
+        logs.unshift(`[${new Date().toLocaleTimeString('vi-VN')}] ${msg}`);
+        if (logs.length > 8) logs.pop();
+        const box = document.getElementById('event-log-list');
+        if (box) box.innerHTML = logs.map(l => `<div class="border-b border-white/5 pb-1">${l}</div>`).join('');
+      }
 
       function getEffWf() {
         if (sim.wfMode === 0) return 0;
         if (sim.wfMode === 2 && (sim.cycleT % 10) >= 6) return 0;
-        if (sim.autoMode && (sim.simWater || (sim.share && sim.p1))) return 0;
+        if (sim.share && sim.p1) return 0;
         let p = sim.wfPower;
-        if (sim.autoMode) {
-          if (sim.eco) { if (sim.soilTemp >= 31) p = Math.min(100, p + 20); else if (sim.soilTemp >= 28.5) p = Math.min(100, p + 10); }
-          if (sim.night) p = Math.min(p, 40);
-        }
+        if (sim.night) p = Math.min(p, 35);
         return p;
       }
 
       const el = id => document.getElementById(id);
-      function drawMiniChart() {
-        const c = el('sim-chart'); if (!c) return;
-        const ctx = c.getContext('2d'), W = c.width, H = c.height, pL = 36, pR = 38, pT = 12, pB = 18;
-        ctx.clearRect(0, 0, W, H);
-        ctx.strokeStyle = 'rgba(148,163,184,0.18)'; ctx.lineWidth = 1;
-        for (let i = 0; i <= 4; i++) {
-          const y = pT + (H - pT - pB) * i / 4;
-          ctx.beginPath(); ctx.moveTo(pL, y); ctx.lineTo(W - pR, y); ctx.stroke();
-          ctx.fillStyle = '#34d399'; ctx.font = '10px Inter'; ctx.fillText((100 - i * 25) + '%', 4, y + 3);
-          ctx.fillStyle = '#fb923c'; ctx.fillText((42 - i * 6) + '°C', W - pR + 4, y + 3);
-        }
-        if (chartHist.length < 2) return;
-        const drawL = (fn, mn, mx, col) => {
-          ctx.beginPath(); ctx.strokeStyle = col; ctx.lineWidth = 2.4;
-          chartHist.forEach((d, idx) => {
-            const x = pL + (idx / (chartHist.length - 1)) * (W - pL - pR);
-            const y = pT + (H - pT - pB) * (1 - (Math.max(mn, Math.min(mx, fn(d))) - mn) / (mx - mn));
-            idx === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
-          });
-          ctx.stroke();
-        };
-        drawL(d => d.m, 0, 100, '#34d399');
-        drawL(d => d.t, 18, 42, '#fb923c');
-      }
-
       function syncUI() {
         const effWf = getEffWf();
-        const isHot = sim.soilTemp >= 35;
-        const alertOn = sim.simWater || isHot;
+        const effLed = sim.ledMode === 0 ? 0 : sim.ledPower;
         el('hud-moist-val').textContent = Math.round(sim.moisture) + '%';
-        el('hud-temp-val').textContent = sim.soilTemp.toFixed(1) + '°C';
-        el('hud-p1-val').textContent = sim.p1 ? 'ĐANG TƯỚI' : 'TẮT';
+        el('hud-p1-val').textContent = sim.p1 ? 'ĐANG PHUN XOAY' : 'TẮT';
         el('hud-p1-val').className = sim.p1 ? 'text-emerald-300' : 'text-slate-400';
         el('hud-p2-val').textContent = effWf > 0 ? (effWf + '%') : 'TẮT';
-        el('hud-led-val').textContent = sim.ledPower + '%';
-        el('hud-alert-badge').classList.toggle('hidden', !alertOn);
+        el('hud-led-val').textContent = effLed + '%';
         el('moist-lbl').textContent = Math.round(sim.moisture) + '%';
         el('moist-slider').value = Math.round(sim.moisture);
-        el('temp-lbl').textContent = sim.soilTemp.toFixed(1) + '°C';
         el('pwm-lbl').textContent = sim.wfPower + '%';
         el('led-lbl').textContent = sim.ledPower + '%';
-        el('lid-btn-label').textContent = sim.lidOpen ? 'Đóng nắp Hộp đen' : 'Mở nắp Hộp đen';
+        el('dry-raw-lbl').textContent = sim.dryRaw;
+        el('wet-raw-lbl').textContent = sim.wetRaw;
 
         el('sim-mode-badge').textContent = sim.autoMode ? 'TỰ ĐỘNG' : 'THỦ CÔNG';
         el('btn-mode-manual').className = !sim.autoMode ? 'py-2.5 rounded-xl text-xs font-bold bg-amber-500/35 text-white border border-amber-400/70' : 'py-2.5 rounded-xl text-xs font-bold bg-white/5 text-slate-300 border border-white/15';
@@ -908,45 +963,45 @@
           const act = Number(b.dataset.wf) === sim.wfMode;
           b.className = act ? 'wf-btn py-2 rounded-xl text-xs font-bold bg-sky-500/35 text-white border border-sky-400/70' : 'wf-btn py-2 rounded-xl text-xs font-bold bg-white/5 text-slate-300 border border-white/15';
         });
+        document.querySelectorAll('.led-btn').forEach(b => {
+          const act = Number(b.dataset.led) === sim.ledMode;
+          b.className = act ? 'led-btn py-2 rounded-xl text-xs font-bold bg-yellow-500/30 text-yellow-100 border border-yellow-400/60' : 'led-btn py-2 rounded-xl text-xs font-bold bg-white/5 text-slate-300 border border-white/15';
+        });
 
-        growLight.intensity = (sim.ledPower / 100) * 1.65;
-        ledStripMat.color.setHSL(0.14, 0.9, 0.25 + (sim.ledPower / 100) * 0.65);
         moistLedMat.color.setHex(sim.moisture <= 35 ? 0xf97316 : (sim.moisture >= 55 ? 0x34d399 : 0x38bdf8));
 
+        // Sync Live SVG pipes
+        const wfOn = effWf > 0;
+        el('svg-wf-pipe').setAttribute('stroke', wfOn ? '#38bdf8' : '#475569');
+        el('svg-wf-drop').setAttribute('stroke', wfOn ? '#7dd3fc' : '#475569');
+        el('svg-ir-pipe').setAttribute('stroke', sim.p1 ? '#34d399' : '#475569');
+
         el('sim-status-text').textContent = !sim.autoMode
-          ? `THỦ CÔNG TOÀN QUYỀN: Bơm 1 ${sim.p1 ? 'ĐANG CHẠY' : 'TẮT'} · Thác ${effWf}% · LED ${sim.ledPower}% (Không bị khóa bởi cảm biến).`
-          : (alertOn ? `TỰ ĐỘNG CẢNH BÁO: ${sim.simWater ? 'Hết nước hồ cá!' : 'Đất quá nóng!'} Đã bảo vệ an toàn.` : `TỰ ĐỘNG: Độ ẩm ${Math.round(sim.moisture)}% (Bật ≤35%, Ngắt ≥55%), Nhiệt đất ${sim.soilTemp.toFixed(1)}°C.`);
+          ? `THỦ CÔNG: Bơm 1 (Vòi xoay) ${sim.p1 ? 'ĐANG CHẠY' : 'TẮT'} · Bơm 2 (Thác chai) ${effWf}% · LED ${effLed}%.`
+          : `TỰ ĐỘNG: Độ ẩm ${Math.round(sim.moisture)}% (Tưới khi ≤35%, Dừng khi ≥55%).`;
       }
 
       // Bind Controls
-      el('btn-mode-manual').onclick = () => { sim.autoMode = false; showToast('Chế độ THỦ CÔNG: Toàn quyền bật/tắt bơm mọi lúc!'); syncUI(); };
-      el('btn-mode-auto').onclick = () => { sim.autoMode = true; showToast('Chế độ TỰ ĐỘNG thông minh đã kích hoạt.'); syncUI(); };
-      el('btn-p1-on').onclick = () => { sim.autoMode = false; sim.p1 = true; showToast('Đã BẬT Bơm 1 tưới nhỏ giọt (Thủ công).'); syncUI(); };
-      el('btn-p1-off').onclick = () => { sim.p1 = false; sim.p1DemoUntil = 0; showToast('Đã TẮT Bơm 1.'); syncUI(); };
-      el('btn-demo-3s').onclick = () => { sim.p1 = true; sim.p1DemoUntil = performance.now() + 3000; showToast('Đang tưới thử 3 giây...'); syncUI(); };
-      el('moist-slider').oninput = e => { sim.moisture = Number(e.target.value); if (sim.autoMode && !sim.simWater && sim.soilTemp < 35) { if (sim.moisture <= 35) sim.p1 = true; else if (sim.moisture >= 55) sim.p1 = false; } syncUI(); };
-      el('temp-slider').oninput = e => { sim.soilTemp = Number(e.target.value); if (sim.autoMode && sim.soilTemp >= 35) sim.p1 = false; syncUI(); };
+      el('btn-mode-manual').onclick = () => { sim.autoMode = false; pushLog('Chuyển sang chế độ THỦ CÔNG'); showToast('Chế độ THỦ CÔNG đã bật.'); syncUI(); };
+      el('btn-mode-auto').onclick = () => { sim.autoMode = true; pushLog('Chuyển sang chế độ TỰ ĐỘNG (≤35% / ≥55%)'); showToast('Chế độ TỰ ĐỘNG đã bật.'); syncUI(); };
+      el('btn-p1-on').onclick = () => { sim.autoMode = false; sim.p1 = true; pushLog('Bật Bơm 1 (Vòi phun xoay vòng)'); showToast('Đã BẬT Bơm 1.'); syncUI(); };
+      el('btn-p1-off').onclick = () => { sim.p1 = false; sim.p1DemoUntil = 0; pushLog('Tắt Bơm 1'); showToast('Đã TẮT Bơm 1.'); syncUI(); };
+      el('btn-demo-3s').onclick = () => { sim.p1 = true; sim.p1DemoUntil = performance.now() + 3000; pushLog('Chạy thử Bơm 1 (3 giây)'); showToast('Đang chạy thử Bơm 1 trong 3 giây...'); syncUI(); };
+      el('btn-unlock').onclick = () => { sim.locked = false; pushLog('Mở khóa an toàn Bơm 1'); showToast('Đã mở khóa an toàn.'); syncUI(); };
+      el('moist-slider').oninput = e => { sim.moisture = Number(e.target.value); if (sim.autoMode) { if (sim.moisture <= 35) sim.p1 = true; else if (sim.moisture >= 55) sim.p1 = false; } syncUI(); };
+      el('btn-cal-dry').onclick = () => { sim.dryRaw = Math.round(1023 - sim.moisture * 5.5); pushLog('Lưu mốc KHÔ EEPROM: A0=' + sim.dryRaw); showToast('Đã lưu mốc KHÔ: A0=' + sim.dryRaw); syncUI(); };
+      el('btn-cal-wet').onclick = () => { sim.wetRaw = Math.round(1023 - sim.moisture * 5.5); pushLog('Lưu mốc ƯỚT EEPROM: A0=' + sim.wetRaw); showToast('Đã lưu mốc ƯỚT: A0=' + sim.wetRaw); syncUI(); };
       el('pwm-slider').oninput = e => { sim.wfPower = Number(e.target.value); syncUI(); };
       el('led-slider').oninput = e => { sim.ledPower = Number(e.target.value); syncUI(); };
-      el('chk-eco').onchange = e => { sim.eco = e.target.checked; syncUI(); };
-      el('chk-night').onchange = e => { sim.night = e.target.checked; syncUI(); };
       el('chk-share').onchange = e => { sim.share = e.target.checked; syncUI(); };
-      document.querySelectorAll('.wf-btn').forEach(b => b.onclick = () => { sim.wfMode = Number(b.dataset.wf); sim.cycleT = 0; syncUI(); });
-      el('btn-sim-water').onclick = () => { sim.simWater = !sim.simWater; if (sim.autoMode && sim.simWater) sim.p1 = false; showToast(sim.simWater ? 'Cảnh báo ĐỎ: Mô phỏng cạn nước hồ cá!' : 'Đã tắt mô phỏng cạn nước.'); syncUI(); };
-      el('btn-test-mail').onclick = () => showToast('Đã gửi thử Email cảnh báo tới nguyenthetai0309@gmail.com!');
-      el('btn-toggle-lid').onclick = () => { sim.lidOpen = !sim.lidOpen; syncUI(); };
-      el('btn-export-csv').onclick = () => {
-        let csv = 'Thoi_gian,Do_am_dat_%,Nhiet_do_dat_C,Bom_1,Thac_PWM_%,LED_%\n';
-        chartHist.forEach(d => { csv += `${d.ts},${d.m.toFixed(0)},${d.t.toFixed(1)},${d.p1?'BAT':'TAT'},${d.wf},${d.led}\n`; });
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' }));
-        a.download = 'STEM_Aquaponics_3D_Data.csv'; a.click();
-        showToast('Đã xuất file CSV dữ liệu thực nghiệm!');
-      };
+      el('chk-night').onchange = e => { sim.night = e.target.checked; syncUI(); };
+      document.querySelectorAll('.wf-btn').forEach(b => b.onclick = () => { sim.wfMode = Number(b.dataset.wf); sim.cycleT = 0; pushLog('Đổi chế độ Bơm 2 (Thác trang trí)'); syncUI(); });
+      document.querySelectorAll('.led-btn').forEach(b => b.onclick = () => { sim.ledMode = Number(b.dataset.led); pushLog('Đổi chế độ LED chân D7'); syncUI(); });
+      el('btn-stop-all').onclick = () => { sim.p1 = false; sim.p1DemoUntil = 0; sim.wfMode = 0; pushLog('DỪNG KHẨN CẤP cả 2 bơm!'); showToast('Đã dừng khẩn cấp cả Bơm 1 và Bơm 2!'); syncUI(); };
 
       // Orbit Camera
       let autoRotate = true, dragging = false, px = 0, py = 0;
-      const cam = { th: 0.45, ph: 1.06, r: 12.2, tg: new THREE.Vector3(0, 1.35, 0), dTh: 0.45, dPh: 1.06, dR: 12.2, dTg: new THREE.Vector3(0, 1.35, 0) };
+      const cam = { th: 0.35, ph: 0.98, r: 11.4, tg: new THREE.Vector3(0, 1.55, 0), dTh: 0.35, dPh: 0.98, dR: 11.4, dTg: new THREE.Vector3(0, 1.55, 0) };
       const dom = renderer.domElement;
       dom.addEventListener('mousedown', e => { dragging = true; autoRotate = false; el('btn-autorotate').textContent = 'Tự xoay 360°: TẮT'; px = e.clientX; py = e.clientY; });
       window.addEventListener('mousemove', e => { if (!dragging) return; cam.dTh -= (e.clientX - px) * 0.008; cam.dPh = Math.max(0.28, Math.min(1.48, cam.dPh - (e.clientY - py) * 0.006)); px = e.clientX; py = e.clientY; });
@@ -963,7 +1018,6 @@
         const p = PART_INFO[k]; if (!p) return;
         cam.dTh = p.cam.theta; cam.dPh = p.cam.phi; cam.dR = p.cam.radius; cam.dTg.set(...p.cam.target);
         autoRotate = (k === 'overview'); el('btn-autorotate').textContent = autoRotate ? 'Tự xoay 360°: BẬT' : 'Tự xoay 360°: TẮT';
-        if (p.lid !== null) sim.lidOpen = p.lid;
         el('part-tag').textContent = p.tag; el('part-title').textContent = p.title; el('part-desc').textContent = p.desc;
         syncUI();
       }
@@ -977,48 +1031,33 @@
         renderer.setSize(container.clientWidth, container.clientHeight);
       });
 
-      // Animation Loop
-      const wfStarts = [[-1.05, 3.6, -0.75], [-1.35, 3.35, -0.6], [-1.92, 2.75, -0.3], [-2.52, 2.15, 0.02]];
-      const wfEnds   = [[-1.58, 2.95, -0.45], [-2.12, 2.35, -0.15], [-2.68, 1.78, 0.15], [-3.12, 1.54, 0.42]];
-      const clock = new THREE.Clock(); let sampleAcc = 0;
+      // Waterfall paths through the 4 bottle caps into left pond
+      const wfStarts = [[0.32, 2.38, -0.78], [0.5, 2.05, -0.5], [0.07, 1.71, -0.1], [-0.43, 1.37, 0.27], [-0.9, 1.05, 0.6]];
+      const wfEnds   = [[0.5, 2.08, -0.5], [0.07, 1.74, -0.1], [-0.43, 1.4, 0.27], [-0.9, 1.08, 0.6], [-1.35, 0.92, 0.85]];
+      const clock = new THREE.Clock();
 
       (function animate() {
         requestAnimationFrame(animate);
         const dt = Math.min(clock.getDelta(), 0.05), elap = clock.getElapsedTime();
         if (sim.wfMode === 2) sim.cycleT += dt;
-        if (sim.p1DemoUntil > 0 && performance.now() >= sim.p1DemoUntil) { sim.p1DemoUntil = 0; sim.p1 = false; showToast('Hoàn thành tưới thử 3 giây!'); syncUI(); }
+        if (sim.p1DemoUntil > 0 && performance.now() >= sim.p1DemoUntil) { sim.p1DemoUntil = 0; sim.p1 = false; pushLog('Hoàn thành chạy thử 3 giây'); showToast('Hoàn thành chạy thử 3 giây!'); syncUI(); }
         if (sim.p1) {
           sim.moisture = Math.min(100, sim.moisture + dt * 4.5);
-          if (sim.autoMode && sim.p1DemoUntil === 0 && sim.moisture >= 55) { sim.p1 = false; showToast('Đủ ẩm 55% — Bơm 1 tự ngắt chống úng!'); syncUI(); }
+          spinnerRotor.rotation.x += dt * 18; // Rotary sprinkler spinning!
+          if (sim.autoMode && sim.p1DemoUntil === 0 && sim.moisture >= 55) { sim.p1 = false; pushLog('Tự động dừng tưới khi đạt ≥55%'); showToast('Đủ ẩm 55% — Bơm 1 tự ngắt!'); syncUI(); }
         }
 
-        // Swim fish smoothly inside tank
-        fishList.forEach(f => {
-          const a = elap * f.spd + f.phase;
-          const nx = f.cx + Math.cos(a) * f.rx, nz = f.cz + Math.sin(a) * f.rz;
-          const dx = -Math.sin(a) * f.rx, dz = Math.cos(a) * f.rz;
-          f.mesh.position.set(nx, f.cy + Math.sin(a * 2) * 0.04, nz);
-          f.mesh.rotation.y = Math.atan2(-dz, dx);
-        });
-
-        // Lid open animation
-        sim.lidProg += ((sim.lidOpen ? 1 : 0) - sim.lidProg) * Math.min(1, dt * 6);
-        lidGroup.position.y = bh + 0.05 + sim.lidProg * 0.7;
-        lidGroup.position.z = -sim.lidProg * 0.55;
-        lidGroup.rotation.x = -sim.lidProg * 0.5;
-        boxLight.intensity = sim.lidProg * 1.4;
-
-        // Waterfall 4-tier particles
+        // Waterfall particles
         const effWf = getEffWf();
         wfPoints.visible = effWf > 0;
         if (effWf > 0) {
           const spd = 0.65 + (effWf / 100) * 1.2;
           const arr = wfGeo.attributes.position.array;
           for (let i = 0; i < wfCnt; i++) {
-            const m = wfMeta[i]; m.t = (m.t + dt * 1.55 * spd) % 1;
+            const m = wfMeta[i]; m.t = (m.t + dt * 1.65 * spd) % 1;
             const s = wfStarts[m.seg], e = wfEnds[m.seg], t = m.t;
             arr[i * 3]     = s[0] + (e[0] - s[0]) * t + m.jx * t;
-            arr[i * 3 + 1] = s[1] + (e[1] - s[1]) * t + Math.sin(t * Math.PI) * 0.12;
+            arr[i * 3 + 1] = s[1] + (e[1] - s[1]) * t + Math.sin(t * Math.PI) * 0.09;
             arr[i * 3 + 2] = s[2] + (e[2] - s[2]) * t + m.jz * t;
           }
           wfGeo.attributes.position.needsUpdate = true;
@@ -1026,37 +1065,18 @@
           ripple.scale.setScalar(0.5 + r * 2.1); ripple.material.opacity = (1 - r) * 0.65;
         } else ripple.material.opacity = 0.08;
 
-        // Drip irrigation droplets
-        dripPoints.visible = sim.p1;
+        // Rotary Sprinkler radial water spray over 3 garden plots
+        sprayPoints.visible = sim.p1;
         if (sim.p1) {
-          const arr = dripGeo.attributes.position.array;
-          for (let i = 0; i < dripCnt; i++) {
-            const m = dripMeta[i]; m.t = (m.t + dt * 1.9) % 1;
-            arr[i * 3] = m.o[0]; arr[i * 3 + 1] = m.o[1] - m.t * 0.42; arr[i * 3 + 2] = m.o[2];
+          const arr = sprayGeo.attributes.position.array;
+          for (let i = 0; i < sprayCnt; i++) {
+            const m = sprayMeta[i]; m.t = (m.t + dt * 1.8 * m.spd) % 1;
+            const rad = m.t * 1.65;
+            arr[i * 3]     = 0.95 + Math.cos(m.ang + elap * 4) * rad + m.t * 0.65;
+            arr[i * 3 + 1] = 1.62 + Math.sin(m.t * Math.PI) * 0.35 - m.t * 0.62;
+            arr[i * 3 + 2] = 0.45 + Math.sin(m.ang + elap * 4) * rad;
           }
-          dripGeo.attributes.position.needsUpdate = true;
-        }
-
-        // Recirculation water return particles under roots -> pond
-        retPoints.visible = sim.p1 || effWf > 0;
-        if (retPoints.visible) {
-          const arr = retGeo.attributes.position.array;
-          for (let i = 0; i < retCnt; i++) {
-            retT[i] = (retT[i] + dt * 0.35) % 1;
-            arr[i * 3] = 3.8 - retT[i] * 5.2;
-            arr[i * 3 + 1] = 0.42;
-            arr[i * 3 + 2] = ((i % 3) - 1) * 1.25;
-          }
-          retGeo.attributes.position.needsUpdate = true;
-        }
-
-        // Record chart sample every 0.8s
-        sampleAcc += dt;
-        if (sampleAcc >= 0.8) {
-          sampleAcc = 0;
-          chartHist.push({ ts: new Date().toLocaleTimeString('vi-VN'), m: sim.moisture, t: sim.soilTemp, p1: sim.p1, wf: effWf, led: sim.ledPower });
-          if (chartHist.length > 45) chartHist.shift();
-          drawMiniChart(); syncUI();
+          sprayGeo.attributes.position.needsUpdate = true;
         }
 
         if (autoRotate && !dragging) cam.dTh += dt * 0.22;
@@ -1067,6 +1087,7 @@
         camera.lookAt(cam.tg);
         renderer.render(scene, camera);
       })();
+      pushLog('Sẵn sàng điều khiển Web ESP8266');
       syncUI();
     }
 
